@@ -1,15 +1,11 @@
 {
- "updatedAt": "2026-11-30T05:54:16.853Z",
+ "updatedAt": "2026-11-30T06:03:00.948Z",
  "generatedAt": "11. 30. 오후 02:52",
  "snapshot": "2026-11-30_1452_monitor",
  "mode": "execute",
- "cycle": 4694,
+ "cycle": 4695,
  "intervalMin": 5,
  "hot": [],
- "lastCycleOk": true,
- "lastError": null,
- "lastActions": null,
- "lastCapacity": null,
- "capacityMode": "execute",
- "durationSec": 99
+ "lastError": "seats 실패",
+ "lastCycleOk": false
 }
