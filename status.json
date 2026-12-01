@@ -1,11 +1,30 @@
 {
- "updatedAt": "2026-12-01T12:11:13.173Z",
- "generatedAt": "12. 1. 오전 08:38",
- "snapshot": "2026-12-01_0838_monitor",
+ "updatedAt": "2026-12-01T12:19:35.977Z",
+ "generatedAt": "12. 1. 오후 09:16",
+ "snapshot": "2026-12-01_2116_monitor",
  "mode": "execute",
- "cycle": 4852,
+ "cycle": 4853,
  "intervalMin": 5,
  "hot": [],
- "lastError": "    if (page.url().includes('nid.naver.com')) throw new Error('네이버 로그인 필요 — 파트너센터가 로그인 화면(nidlogin)으로 이동됨. 작업용 Chrome 에서 네이버에 다시 로그인해 주세요.');\r |                                                     ^\r | Error: 네이버 로그인 필요 — 파트너센터가 로그인 화면(nidlogin)으로 이동됨. 작업용 Chrome 에서 네이버에 다시 로그인해 주세요.\r |     at fetch",
- "lastCycleOk": false
+ "lastCycleOk": true,
+ "lastError": null,
+ "lastActions": null,
+ "lastCapacity": {
+  "mode": "execute",
+  "count": 7,
+  "ok": 7,
+  "skipped": 0,
+  "failed": 0,
+  "items": [
+   "네이버 2026-12-03 16:30 70분 기념일빼낭시에 1인 정원 30→22 (잔여 22)",
+   "네이버 2026-12-03 16:30 60분 베이킹클래스 1인 (*1인 1체험 필수) 정원 30→24 (잔여 22)",
+   "네이버 2026-12-03 16:30 70분 산타 곰돌이마들렌 1인 정원 30→22 (잔여 22)",
+   "네이버 2026-12-12 13:00 70분 기념일빼낭시에 1인 정원 30→22 (잔여 22)",
+   "네이버 2026-12-12 13:00 60분 베이킹클래스 1인 (*1인 1체험 필수) 정원 30→22 (잔여 22)",
+   "네이버 2026-12-12 13:00 70분 산타 곰돌이마들렌 1인 정원 30→24 (잔여 22)",
+   "솜씨당 2026-12-03 16:30 [잠실] 곰돌이마들렌 6PC , 가을데이트 추천 40→22 (잔여 22)"
+  ]
+ },
+ "capacityMode": "execute",
+ "durationSec": 193
 }
