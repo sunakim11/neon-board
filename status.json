@@ -1,9 +1,9 @@
 {
- "updatedAt": "2026-12-01T14:55:18.704Z",
- "generatedAt": "12. 1. 오후 11:53",
- "snapshot": "2026-12-01_2353_monitor",
+ "updatedAt": "2026-12-01T15:01:58.023Z",
+ "generatedAt": "12. 2. 오전 12:00",
+ "snapshot": "2026-12-02_0000_monitor",
  "mode": "execute",
- "cycle": 4876,
+ "cycle": 4877,
  "intervalMin": 5,
  "hot": [],
  "lastCycleOk": true,
