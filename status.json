@@ -1,9 +1,9 @@
 {
- "updatedAt": "2026-12-02T11:46:42.421Z",
+ "updatedAt": "2026-12-02T11:51:51.551Z",
  "generatedAt": "12. 2. 오후 01:54",
  "snapshot": "2026-12-02_1354_monitor",
  "mode": "execute",
- "cycle": 5005,
+ "cycle": 5006,
  "intervalMin": 5,
  "hot": [],
  "lastError": "    if (page.url().includes('nid.naver.com')) throw new Error('네이버 로그인 필요 — 파트너센터가 로그인 화면(nidlogin)으로 이동됨. 작업용 Chrome 에서 네이버에 다시 로그인해 주세요.');\r |                                                     ^\r | Error: 네이버 로그인 필요 — 파트너센터가 로그인 화면(nidlogin)으로 이동됨. 작업용 Chrome 에서 네이버에 다시 로그인해 주세요.\r |     at fetch",
