@@ -1,25 +1,15 @@
 {
- "updatedAt": "2026-12-03T15:00:17.252Z",
- "generatedAt": "12. 3. 오후 11:58",
- "snapshot": "2026-12-03_2358_monitor",
+ "updatedAt": "2026-12-03T15:07:05.181Z",
+ "generatedAt": "12. 4. 오전 12:05",
+ "snapshot": "2026-12-04_0005_monitor",
  "mode": "execute",
- "cycle": 5196,
+ "cycle": 5197,
  "intervalMin": 5,
  "hot": [],
  "lastCycleOk": true,
  "lastError": null,
  "lastActions": null,
- "lastCapacity": {
-  "mode": "execute",
-  "count": 2,
-  "ok": 2,
-  "skipped": 0,
-  "failed": 0,
-  "items": [
-   "네이버 2026-12-18 16:00 70분 탱글촉촉 에그타르트 1인 정원 30→20 (잔여 20)",
-   "솜씨당 2026-12-18 16:00 [잠실] 바삭쫀득 토스트 휘낭시에 8pc 만들기 40→24 (잔여 20)"
-  ]
- },
+ "lastCapacity": null,
  "capacityMode": "execute",
- "durationSec": 112
+ "durationSec": 101
 }
