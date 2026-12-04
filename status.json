@@ -1,15 +1,24 @@
 {
- "updatedAt": "2026-12-04T12:43:43.811Z",
- "generatedAt": "12. 4. 오후 09:42",
- "snapshot": "2026-12-04_2142_monitor",
+ "updatedAt": "2026-12-04T12:50:38.140Z",
+ "generatedAt": "12. 4. 오후 09:48",
+ "snapshot": "2026-12-04_2148_monitor",
  "mode": "execute",
- "cycle": 5344,
+ "cycle": 5345,
  "intervalMin": 5,
  "hot": [],
  "lastCycleOk": true,
  "lastError": null,
  "lastActions": null,
- "lastCapacity": null,
+ "lastCapacity": {
+  "mode": "execute",
+  "count": 1,
+  "ok": 1,
+  "skipped": 0,
+  "failed": 0,
+  "items": [
+   "네이버 2026-12-12 18:30 60분 달콤쫀득 과일모찌 만들기 정원 8→6 (잔여 6)"
+  ]
+ },
  "capacityMode": "execute",
- "durationSec": 103
+ "durationSec": 109
 }
