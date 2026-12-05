@@ -1,11 +1,15 @@
 {
- "updatedAt": "2026-12-05T22:49:17.554Z",
- "generatedAt": "12. 6. 오전 07:23",
- "snapshot": "2026-12-06_0723_monitor",
+ "updatedAt": "2026-12-05T22:58:14.444Z",
+ "generatedAt": "12. 6. 오전 07:55",
+ "snapshot": "2026-12-06_0755_monitor",
  "mode": "execute",
- "cycle": 5591,
+ "cycle": 5592,
  "intervalMin": 5,
  "hot": [],
- "lastError": "  log: [\r |     '  - navigating to \"https://partner.booking.naver.com/bizes/1383645/biz-items\", waiting until \"domcontentloaded\"'\r |   ],\r |   name: 'TimeoutError'\r | }\r | Node.js v24.19.0\r",
- "lastCycleOk": false
+ "lastCycleOk": true,
+ "lastError": null,
+ "lastActions": null,
+ "lastCapacity": null,
+ "capacityMode": "execute",
+ "durationSec": 201
 }
