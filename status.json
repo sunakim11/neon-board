@@ -1,11 +1,30 @@
 {
- "updatedAt": "2026-12-05T03:42:52.189Z",
- "generatedAt": "12. 5. 오전 10:10",
- "snapshot": "2026-12-05_1010_monitor",
+ "updatedAt": "2026-12-05T03:50:13.733Z",
+ "generatedAt": "12. 5. 오후 12:47",
+ "snapshot": "2026-12-05_1247_monitor",
  "mode": "execute",
- "cycle": 5454,
+ "cycle": 5455,
  "intervalMin": 5,
  "hot": [],
- "lastError": "  log: [\r |     '  - navigating to \"https://partner.booking.naver.com/bizes/1383645/biz-items\", waiting until \"domcontentloaded\"'\r |   ],\r |   name: 'Error'\r | }\r | Node.js v24.19.0\r",
- "lastCycleOk": false
+ "lastCycleOk": true,
+ "lastError": null,
+ "lastActions": null,
+ "lastCapacity": {
+  "mode": "execute",
+  "count": 7,
+  "ok": 7,
+  "skipped": 0,
+  "failed": 0,
+  "items": [
+   "네이버 2026-12-05 13:00 70분 기념일빼낭시에 1인 정원 20→18 (잔여 18)",
+   "네이버 2026-12-05 13:00 60분 베이킹클래스 1인 (*1인 1체험 필수) 정원 20→18 (잔여 18)",
+   "네이버 2026-12-05 13:00 70분 토스트 휘낭시에 정원 20→18 (잔여 18)",
+   "네이버 2026-12-05 13:00 70분 산타 곰돌이마들렌 1인 정원 20→18 (잔여 18)",
+   "네이버 2026-12-05 13:00 80분 키티 빼빼로 휘낭시에 정원 20→18 (잔여 18)",
+   "네이버 2026-12-05 13:00 70분 하트휘낭시에 정원 20→18 (잔여 18)",
+   "네이버 2026-12-05 13:00 헬로키티 마들렌 1인 정원 20→18 (잔여 18)"
+  ]
+ },
+ "capacityMode": "execute",
+ "durationSec": 137
 }
