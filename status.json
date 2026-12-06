@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-06T01:39:12.813Z",
+ "updatedAt": "2026-12-06T01:51:02.753Z",
  "generatedAt": "12. 6. 오전 10:16",
  "snapshot": "2026-12-06_1016_monitor",
  "mode": "execute",
- "cycle": 5606,
+ "cycle": 5607,
  "intervalMin": 5,
  "hot": [],
- "lastError": "          ^\r | Error: 브라우저 데몬에 접속할 수 없습니다 (http://127.0.0.1:9222). 먼저 터미널에서  node src/browser.mjs  를 실행해 창을 켜두세요.\r |     at connectBrowser (file:///C:/Users/%EA%B9%80%EC%84%A0%EC%95%84/Desktop/neon/src/lib/browser.mjs:62:11)\r |     at async fetchSssd (file:///C:/Users/%EA%B9%80%EC%84%A0%EC%95%84/Des",
+ "lastError": "    at connectBrowser (file:///C:/Users/%EA%B9%80%EC%84%A0%EC%95%84/Desktop/neon/src/lib/browser.mjs:62:11)\r |     at runNextTicks (node:internal/process/task_queues:65:5)\r |     at process.processImmediate (node:internal/timers:502:9)\r |     at async fetchSssd (file:///C:/Users/%EA%B9%80%EC%84%A0%E",
  "lastCycleOk": false
 }
