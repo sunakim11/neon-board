@@ -1,11 +1,15 @@
 {
- "updatedAt": "2026-12-06T01:51:02.753Z",
- "generatedAt": "12. 6. 오전 10:16",
- "snapshot": "2026-12-06_1016_monitor",
+ "updatedAt": "2026-12-06T02:10:19.772Z",
+ "generatedAt": "12. 6. 오전 11:07",
+ "snapshot": "2026-12-06_1107_monitor",
  "mode": "execute",
- "cycle": 5607,
+ "cycle": 5608,
  "intervalMin": 5,
  "hot": [],
- "lastError": "    at connectBrowser (file:///C:/Users/%EA%B9%80%EC%84%A0%EC%95%84/Desktop/neon/src/lib/browser.mjs:62:11)\r |     at runNextTicks (node:internal/process/task_queues:65:5)\r |     at process.processImmediate (node:internal/timers:502:9)\r |     at async fetchSssd (file:///C:/Users/%EA%B9%80%EC%84%A0%E",
- "lastCycleOk": false
+ "lastCycleOk": true,
+ "lastError": null,
+ "lastActions": null,
+ "lastCapacity": null,
+ "capacityMode": "execute",
+ "durationSec": 834
 }
