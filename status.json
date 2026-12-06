@@ -1,9 +1,9 @@
 {
- "updatedAt": "2026-12-06T05:35:01.860Z",
+ "updatedAt": "2026-12-06T05:55:44.718Z",
  "generatedAt": "12. 6. 오전 11:35",
  "snapshot": "2026-12-06_1135_monitor",
  "mode": "execute",
- "cycle": 5620,
+ "cycle": 5621,
  "intervalMin": 5,
  "hot": [],
  "lastError": "데몬 브라우저가 60초 안에 뜨지 않음",
