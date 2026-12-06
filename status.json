@@ -1,9 +1,9 @@
 {
- "updatedAt": "2026-12-06T02:28:53.989Z",
- "generatedAt": "12. 6. 오전 11:24",
- "snapshot": "2026-12-06_1124_monitor",
+ "updatedAt": "2026-12-06T02:38:46.830Z",
+ "generatedAt": "12. 6. 오전 11:35",
+ "snapshot": "2026-12-06_1135_monitor",
  "mode": "execute",
- "cycle": 5610,
+ "cycle": 5611,
  "intervalMin": 5,
  "hot": [],
  "lastCycleOk": true,
@@ -11,14 +11,15 @@
  "lastActions": null,
  "lastCapacity": {
   "mode": "execute",
-  "count": 1,
-  "ok": null,
-  "skipped": null,
-  "failed": null,
+  "count": 2,
+  "ok": 2,
+  "skipped": 0,
+  "failed": 0,
   "items": [
-   "네이버 2026-12-06 14:00 (NEW) 키티 왁뿌 아그작 케이크 정원 12→10 (잔여 10)"
+   "네이버 2026-12-06 14:00 (NEW) 키티 왁뿌 아그작 케이크 정원 12→10 (잔여 10)",
+   "네이버 2026-12-06 14:30 60분 달콤쫀득 과일모찌 만들기 정원 7→6 (잔여 1)"
   ]
  },
  "capacityMode": "execute",
- "durationSec": 267
+ "durationSec": 240
 }
