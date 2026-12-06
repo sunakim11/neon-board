@@ -1,4 +1,11 @@
 {
- "updatedAt": "2026-12-06T02:19:21.406Z",
- "active": []
+ "updatedAt": "2026-12-06T02:28:54.187Z",
+ "active": [
+  {
+   "key": "apply",
+   "title": "[긴급] 자동 마감 쓰기 실패 — 수동 확인 필요",
+   "since": "2026-12-06T02:28:53.898Z",
+   "detail": "management\", waiting until \"domcontentloaded\"\u001b[22m\r\n\r\n    at C:\\Users\\김선아\\Desktop\\neon\\src\\apply.mjs:58:38 {\r\n  log: [\r\n    '  - navigating to \"https://partner.booking.naver.com/bizes/1383645/simple-management\", waiting until \"domcontentloaded\"'\r\n  ],\r\n  name: 'TimeoutError'\r\n}\r\n\r\nNode.js v24.19.0\r\n"
+  }
+ ]
 }
