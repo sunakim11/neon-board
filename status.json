@@ -1,15 +1,11 @@
 {
- "updatedAt": "2026-12-06T01:18:26.309Z",
+ "updatedAt": "2026-12-06T01:26:37.317Z",
  "generatedAt": "12. 6. 오전 10:16",
  "snapshot": "2026-12-06_1016_monitor",
  "mode": "execute",
- "cycle": 5604,
+ "cycle": 5605,
  "intervalMin": 5,
  "hot": [],
- "lastCycleOk": true,
- "lastError": null,
- "lastActions": null,
- "lastCapacity": null,
- "capacityMode": "execute",
- "durationSec": 164
+ "lastError": "          ^\r | Error: 브라우저 데몬에 접속할 수 없습니다 (http://127.0.0.1:9222). 먼저 터미널에서  node src/browser.mjs  를 실행해 창을 켜두세요.\r |     at connectBrowser (file:///C:/Users/%EA%B9%80%EC%84%A0%EC%95%84/Desktop/neon/src/lib/browser.mjs:62:11)\r |     at async fetchNaver (file:///C:/Users/%EA%B9%80%EC%84%A0%EC%95%84/De",
+ "lastCycleOk": false
 }
