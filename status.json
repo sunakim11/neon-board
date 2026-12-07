@@ -1,15 +1,28 @@
 {
- "updatedAt": "2026-12-07T18:41:47.698Z",
- "generatedAt": "12. 8. 오전 03:39",
- "snapshot": "2026-12-08_0339_monitor",
+ "updatedAt": "2026-12-07T18:54:52.883Z",
+ "generatedAt": "12. 8. 오전 03:47",
+ "snapshot": "2026-12-08_0347_monitor",
  "mode": "execute",
- "cycle": 5770,
+ "cycle": 5771,
  "intervalMin": 5,
  "hot": [],
  "lastCycleOk": true,
  "lastError": null,
  "lastActions": null,
- "lastCapacity": null,
+ "lastCapacity": {
+  "mode": "execute",
+  "count": 5,
+  "ok": 5,
+  "skipped": 0,
+  "failed": 0,
+  "items": [
+   "네이버 2026-12-08 14:30 [기념일추천] 크리스마스 휘낭시에 정원 20→12 (잔여 12)",
+   "네이버 2026-12-08 16:30 [기념일추천] 크리스마스 휘낭시에 정원 20→12 (잔여 12)",
+   "네이버 2026-12-09 18:00 [기념일추천] 크리스마스 휘낭시에 정원 20→18 (잔여 18)",
+   "네이버 2026-12-11 14:30 [기념일추천] 크리스마스 휘낭시에 정원 20→12 (잔여 12)",
+   "네이버 2026-12-19 14:00 [기념일추천] 크리스마스 휘낭시에 정원 20→17 (잔여 17)"
+  ]
+ },
  "capacityMode": "execute",
- "durationSec": 140
+ "durationSec": 476
 }
