@@ -1,25 +1,15 @@
 {
- "updatedAt": "2026-12-07T17:09:43.734Z",
- "generatedAt": "12. 8. 오전 02:07",
- "snapshot": "2026-12-08_0207_monitor",
+ "updatedAt": "2026-12-07T17:16:29.826Z",
+ "generatedAt": "12. 8. 오전 02:14",
+ "snapshot": "2026-12-08_0214_monitor",
  "mode": "execute",
- "cycle": 5757,
+ "cycle": 5758,
  "intervalMin": 5,
  "hot": [],
  "lastCycleOk": true,
  "lastError": null,
  "lastActions": null,
- "lastCapacity": {
-  "mode": "execute",
-  "count": 2,
-  "ok": 2,
-  "skipped": 0,
-  "failed": 0,
-  "items": [
-   "네이버 2026-12-13 13:00 70분 산타 곰돌이마들렌 1인 정원 30→22 (잔여 22)",
-   "솜씨당 2026-12-08 16:30 [잠실] 곰돌이마들렌 6PC , 가을데이트 추천 40→12 (잔여 12)"
-  ]
- },
+ "lastCapacity": null,
  "capacityMode": "execute",
- "durationSec": 137
+ "durationSec": 99
 }
