@@ -1,9 +1,9 @@
 {
- "updatedAt": "2026-12-08T14:40:37.260Z",
- "generatedAt": "12. 8. 오후 11:38",
- "snapshot": "2026-12-08_2338_monitor",
+ "updatedAt": "2026-12-08T14:47:29.664Z",
+ "generatedAt": "12. 8. 오후 11:45",
+ "snapshot": "2026-12-08_2345_monitor",
  "mode": "execute",
- "cycle": 5880,
+ "cycle": 5881,
  "intervalMin": 5,
  "hot": [],
  "lastCycleOk": true,
@@ -11,17 +11,14 @@
  "lastActions": null,
  "lastCapacity": {
   "mode": "execute",
-  "count": 4,
-  "ok": 4,
+  "count": 1,
+  "ok": 1,
   "skipped": 0,
   "failed": 0,
   "items": [
-   "네이버 2026-12-25 15:30 [시즌Best] 풀패키지 크리스마스 휘낭시에 정원 20→18 (잔여 18)",
-   "네이버 2026-12-25 15:30 [기념일추천] 크리스마스 휘낭시에 정원 20→18 (잔여 18)",
-   "네이버 2026-12-25 17:30 [시즌Best] 풀패키지 크리스마스 휘낭시에 정원 20→18 (잔여 18)",
-   "네이버 2026-12-25 17:30 [기념일추천] 크리스마스 휘낭시에 정원 20→18 (잔여 18)"
+   "네이버 2026-12-24 13:30 (NEW)크리스마스 트리 케이크 1인 정원 24→18 (잔여 18)"
   ]
  },
  "capacityMode": "execute",
- "durationSec": 118
+ "durationSec": 108
 }
