@@ -1,15 +1,25 @@
 {
- "updatedAt": "2026-12-08T14:31:13.926Z",
- "generatedAt": "12. 8. 오후 11:29",
- "snapshot": "2026-12-08_2329_monitor",
+ "updatedAt": "2026-12-08T14:38:27.297Z",
+ "generatedAt": "12. 8. 오후 11:36",
+ "snapshot": "2026-12-08_2336_monitor",
  "mode": "execute",
- "cycle": 5878,
+ "cycle": 5879,
  "intervalMin": 5,
  "hot": [],
  "lastCycleOk": true,
  "lastError": null,
  "lastActions": null,
- "lastCapacity": null,
+ "lastCapacity": {
+  "mode": "execute",
+  "count": 2,
+  "ok": 2,
+  "skipped": 0,
+  "failed": 0,
+  "items": [
+   "네이버 2026-12-25 15:30 풀패키지 크리스마스 산타키티 마들렌 정원 8→6 (잔여 6)",
+   "네이버 2026-12-25 17:30 풀패키지 크리스마스 산타키티 마들렌 정원 8→6 (잔여 6)"
+  ]
+ },
  "capacityMode": "execute",
- "durationSec": 106
+ "durationSec": 118
 }
