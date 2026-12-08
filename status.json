@@ -1,9 +1,9 @@
 {
- "updatedAt": "2026-12-08T14:47:29.664Z",
- "generatedAt": "12. 8. 오후 11:45",
- "snapshot": "2026-12-08_2345_monitor",
+ "updatedAt": "2026-12-08T14:54:22.096Z",
+ "generatedAt": "12. 8. 오후 11:52",
+ "snapshot": "2026-12-08_2352_monitor",
  "mode": "execute",
- "cycle": 5881,
+ "cycle": 5882,
  "intervalMin": 5,
  "hot": [],
  "lastCycleOk": true,
@@ -16,7 +16,7 @@
   "skipped": 0,
   "failed": 0,
   "items": [
-   "네이버 2026-12-24 13:30 (NEW)크리스마스 트리 케이크 1인 정원 24→18 (잔여 18)"
+   "네이버 2026-12-23 15:00 [시즌한정] 크리스마스 케이크 페인팅(2인) 정원 12→11 (잔여 22, 1단위=2명)"
   ]
  },
  "capacityMode": "execute",
