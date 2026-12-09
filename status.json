@@ -1,15 +1,27 @@
 {
- "updatedAt": "2026-12-09T17:32:20.870Z",
- "generatedAt": "12. 10. 오전 02:30",
- "snapshot": "2026-12-10_0230_monitor",
+ "updatedAt": "2026-12-09T17:39:38.554Z",
+ "generatedAt": "12. 10. 오전 02:37",
+ "snapshot": "2026-12-10_0237_monitor",
  "mode": "execute",
- "cycle": 6086,
+ "cycle": 6087,
  "intervalMin": 5,
  "hot": [],
  "lastCycleOk": true,
  "lastError": null,
  "lastActions": null,
- "lastCapacity": null,
+ "lastCapacity": {
+  "mode": "execute",
+  "count": 4,
+  "ok": 4,
+  "skipped": 0,
+  "failed": 0,
+  "items": [
+   "네이버 2026-12-10 16:30 70분 기념일빼낭시에 1인 정원 30→22 (잔여 22)",
+   "네이버 2026-12-10 16:30 60분 베이킹클래스 1인 (*1인 1체험 필수) 정원 30→24 (잔여 22)",
+   "네이버 2026-12-10 16:30 70분 산타 곰돌이마들렌 1인 정원 30→22 (잔여 22)",
+   "솜씨당 2026-12-10 16:30 [잠실] 곰돌이마들렌 6PC , 가을데이트 추천 40→22 (잔여 22)"
+  ]
+ },
  "capacityMode": "execute",
- "durationSec": 111
+ "durationSec": 134
 }
