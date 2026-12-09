@@ -1,11 +1,35 @@
 {
- "updatedAt": "2026-12-09T13:05:35.419Z",
- "generatedAt": "12. 9. 오후 09:31",
- "snapshot": "2026-12-09_2131_monitor",
+ "updatedAt": "2026-12-09T14:23:54.940Z",
+ "generatedAt": "12. 9. 오후 11:21",
+ "snapshot": "2026-12-09_2321_monitor",
  "mode": "execute",
- "cycle": 6058,
+ "cycle": 6059,
  "intervalMin": 5,
  "hot": [],
- "lastError": "  log: [\r |     '  - navigating to \"https://partner.booking.naver.com/bizes/1383645/biz-items\", waiting until \"domcontentloaded\"'\r |   ],\r |   name: 'Error'\r | }\r | Node.js v24.19.0\r",
- "lastCycleOk": false
+ "lastCycleOk": true,
+ "lastError": null,
+ "lastActions": {
+  "mode": "execute",
+  "count": 2,
+  "ok": 2,
+  "skipped": 0,
+  "failed": 0,
+  "items": [
+   "네이버 2026-12-25 15:30 풀패키지 크리스마스 산타키티 마들렌",
+   "네이버 2026-12-25 15:30 산타 키티 마들렌(12월 추천)"
+  ]
+ },
+ "lastCapacity": {
+  "mode": "execute",
+  "count": 2,
+  "ok": 2,
+  "skipped": 0,
+  "failed": 0,
+  "items": [
+   "네이버 2026-12-25 15:30 [시즌Best] 풀패키지 크리스마스 휘낭시에 정원 14→12 (잔여 10)",
+   "네이버 2026-12-25 15:30 [기념일추천] 크리스마스 휘낭시에 정원 12→10 (잔여 10)"
+  ]
+ },
+ "capacityMode": "execute",
+ "durationSec": 138
 }
