@@ -1,15 +1,24 @@
 {
- "updatedAt": "2026-12-10T20:58:06.427Z",
- "generatedAt": "12. 11. 오전 05:54",
- "snapshot": "2026-12-11_0554_monitor",
+ "updatedAt": "2026-12-10T21:06:49.556Z",
+ "generatedAt": "12. 11. 오전 06:03",
+ "snapshot": "2026-12-11_0603_monitor",
  "mode": "execute",
- "cycle": 6319,
+ "cycle": 6320,
  "intervalMin": 5,
  "hot": [],
  "lastCycleOk": true,
  "lastError": null,
  "lastActions": null,
- "lastCapacity": null,
+ "lastCapacity": {
+  "mode": "execute",
+  "count": 1,
+  "ok": 1,
+  "skipped": 0,
+  "failed": 0,
+  "items": [
+   "네이버 2026-12-11 16:30 60분 베이킹클래스 1인 (*1인 1체험 필수) 정원 30→24 (잔여 22)"
+  ]
+ },
  "capacityMode": "execute",
- "durationSec": 204
+ "durationSec": 217
 }
