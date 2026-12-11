@@ -1,26 +1,11 @@
 {
- "updatedAt": "2026-12-11T13:48:22.205Z",
+ "updatedAt": "2026-12-11T14:04:23.738Z",
  "generatedAt": "12. 11. 오후 10:44",
  "snapshot": "2026-12-11_2244_monitor",
  "mode": "execute",
- "cycle": 6348,
+ "cycle": 6349,
  "intervalMin": 5,
  "hot": [],
- "lastCycleOk": true,
- "lastError": null,
- "lastActions": null,
- "lastCapacity": {
-  "mode": "execute",
-  "count": 3,
-  "ok": 3,
-  "skipped": 0,
-  "failed": 0,
-  "items": [
-   "네이버 2026-12-17 16:30 60분 베이킹클래스 1인 (*1인 1체험 필수) 정원 30→24 (잔여 20)",
-   "네이버 2026-12-17 16:30 70분 산타 곰돌이마들렌 1인 정원 30→20 (잔여 20)",
-   "네이버 2026-12-25 13:30 풀패키지 크리스마스 산타키티 마들렌 정원 6→5 (잔여 3)"
-  ]
- },
- "capacityMode": "execute",
- "durationSec": 231
+ "lastError": "데몬 브라우저가 60초 안에 뜨지 않음",
+ "lastCycleOk": false
 }
