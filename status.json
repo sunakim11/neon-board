@@ -1,24 +1,15 @@
 {
- "updatedAt": "2026-12-12T07:19:22.761Z",
- "generatedAt": "12. 12. 오후 04:17",
- "snapshot": "2026-12-12_1617_monitor",
+ "updatedAt": "2026-12-12T07:26:27.206Z",
+ "generatedAt": "12. 12. 오후 04:24",
+ "snapshot": "2026-12-12_1624_monitor",
  "mode": "execute",
- "cycle": 6482,
+ "cycle": 6483,
  "intervalMin": 5,
  "hot": [],
  "lastCycleOk": true,
  "lastError": null,
  "lastActions": null,
- "lastCapacity": {
-  "mode": "execute",
-  "count": 1,
-  "ok": 1,
-  "skipped": 0,
-  "failed": 0,
-  "items": [
-   "네이버 2026-12-25 13:30 풀패키지 크리스마스 산타키티 마들렌 정원 5→4 (잔여 2)"
-  ]
- },
+ "lastCapacity": null,
  "capacityMode": "execute",
- "durationSec": 130
+ "durationSec": 119
 }
