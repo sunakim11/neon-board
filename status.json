@@ -1,15 +1,24 @@
 {
- "updatedAt": "2026-12-12T13:34:05.086Z",
- "generatedAt": "12. 12. 오후 10:32",
- "snapshot": "2026-12-12_2232_monitor",
+ "updatedAt": "2026-12-12T13:41:12.314Z",
+ "generatedAt": "12. 12. 오후 10:39",
+ "snapshot": "2026-12-12_2239_monitor",
  "mode": "execute",
- "cycle": 6516,
+ "cycle": 6517,
  "intervalMin": 5,
  "hot": [],
  "lastCycleOk": true,
  "lastError": null,
  "lastActions": null,
- "lastCapacity": null,
+ "lastCapacity": {
+  "mode": "execute",
+  "count": 1,
+  "ok": 1,
+  "skipped": 0,
+  "failed": 0,
+  "items": [
+   "솜씨당 2026-12-19 18:00 [잠실][송파] 왁뿌 아그작 케이크 1box 만들기 (여름데이트 추천) 10→9 (잔여 9)"
+  ]
+ },
  "capacityMode": "execute",
- "durationSec": 110
+ "durationSec": 122
 }
