@@ -1,26 +1,15 @@
 {
- "updatedAt": "2026-12-12T22:54:07.708Z",
- "generatedAt": "12. 13. 오전 07:52",
- "snapshot": "2026-12-13_0752_monitor",
+ "updatedAt": "2026-12-12T23:01:07.822Z",
+ "generatedAt": "12. 13. 오전 07:59",
+ "snapshot": "2026-12-13_0759_monitor",
  "mode": "execute",
- "cycle": 6596,
+ "cycle": 6597,
  "intervalMin": 5,
  "hot": [],
  "lastCycleOk": true,
  "lastError": null,
  "lastActions": null,
- "lastCapacity": {
-  "mode": "execute",
-  "count": 3,
-  "ok": 3,
-  "skipped": 0,
-  "failed": 0,
-  "items": [
-   "네이버 2026-12-25 11:30 [시즌Best] 풀패키지 크리스마스 휘낭시에 정원 20→18 (잔여 18)",
-   "네이버 2026-12-25 11:30 [기념일추천] 크리스마스 휘낭시에 정원 20→18 (잔여 18)",
-   "네이버 2026-12-25 11:30 풀패키지 크리스마스 산타키티 마들렌 정원 8→6 (잔여 6)"
-  ]
- },
+ "lastCapacity": null,
  "capacityMode": "execute",
- "durationSec": 130
+ "durationSec": 112
 }
