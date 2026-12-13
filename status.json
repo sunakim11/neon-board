@@ -1,24 +1,15 @@
 {
- "updatedAt": "2026-12-13T04:30:30.831Z",
- "generatedAt": "12. 13. 오후 01:28",
- "snapshot": "2026-12-13_1328_monitor",
+ "updatedAt": "2026-12-13T04:37:31.270Z",
+ "generatedAt": "12. 13. 오후 01:35",
+ "snapshot": "2026-12-13_1335_monitor",
  "mode": "execute",
- "cycle": 6644,
+ "cycle": 6645,
  "intervalMin": 5,
  "hot": [],
  "lastCycleOk": true,
  "lastError": null,
  "lastActions": null,
- "lastCapacity": {
-  "mode": "execute",
-  "count": 1,
-  "ok": 1,
-  "skipped": 0,
-  "failed": 0,
-  "items": [
-   "네이버 2026-12-24 13:30 [시즌Best] 풀패키지 크리스마스 휘낭시에 정원 20→18 (잔여 18)"
-  ]
- },
+ "lastCapacity": null,
  "capacityMode": "execute",
- "durationSec": 145
+ "durationSec": 112
 }
