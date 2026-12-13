@@ -1,27 +1,15 @@
 {
- "updatedAt": "2026-12-13T14:06:19.013Z",
- "generatedAt": "12. 13. 오후 11:04",
- "snapshot": "2026-12-13_2304_monitor",
+ "updatedAt": "2026-12-13T14:13:16.809Z",
+ "generatedAt": "12. 13. 오후 11:11",
+ "snapshot": "2026-12-13_2311_monitor",
  "mode": "execute",
- "cycle": 6723,
+ "cycle": 6724,
  "intervalMin": 5,
  "hot": [],
  "lastCycleOk": true,
  "lastError": null,
  "lastActions": null,
- "lastCapacity": {
-  "mode": "execute",
-  "count": 4,
-  "ok": 4,
-  "skipped": 0,
-  "failed": 0,
-  "items": [
-   "네이버 2026-12-19 16:00 70분 기념일빼낭시에 1인 정원 30→22 (잔여 22)",
-   "네이버 2026-12-19 16:00 60분 베이킹클래스 1인 (*1인 1체험 필수) 정원 30→22 (잔여 22)",
-   "네이버 2026-12-19 16:00 70분 산타 곰돌이마들렌 1인 정원 30→22 (잔여 22)",
-   "솜씨당 2026-12-20 14:30 [잠실] 달콤쫀득 감정선 요거트 과일모찌 만들기 6→4 (잔여 4)"
-  ]
- },
+ "lastCapacity": null,
  "capacityMode": "execute",
- "durationSec": 131
+ "durationSec": 112
 }
