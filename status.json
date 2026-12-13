@@ -1,15 +1,24 @@
 {
- "updatedAt": "2026-12-13T04:59:44.828Z",
- "generatedAt": "12. 13. 오후 01:57",
- "snapshot": "2026-12-13_1357_monitor",
+ "updatedAt": "2026-12-13T05:06:56.704Z",
+ "generatedAt": "12. 13. 오후 02:04",
+ "snapshot": "2026-12-13_1404_monitor",
  "mode": "execute",
- "cycle": 6648,
+ "cycle": 6649,
  "intervalMin": 5,
  "hot": [],
  "lastCycleOk": true,
  "lastError": null,
  "lastActions": null,
- "lastCapacity": null,
+ "lastCapacity": {
+  "mode": "execute",
+  "count": 1,
+  "ok": 1,
+  "skipped": 0,
+  "failed": 0,
+  "items": [
+   "네이버 2026-12-24 13:30 (NEW)크리스마스 커플 트리 케이크 2인 정원 18→9 (잔여 18, 1단위=2명)"
+  ]
+ },
  "capacityMode": "execute",
- "durationSec": 144
+ "durationSec": 125
 }
