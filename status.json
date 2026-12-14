@@ -1,25 +1,15 @@
 {
- "updatedAt": "2026-12-14T11:36:24.390Z",
- "generatedAt": "12. 14. 오후 08:34",
- "snapshot": "2026-12-14_2034_monitor",
+ "updatedAt": "2026-12-14T11:43:42.145Z",
+ "generatedAt": "12. 14. 오후 08:41",
+ "snapshot": "2026-12-14_2041_monitor",
  "mode": "execute",
- "cycle": 6886,
+ "cycle": 6887,
  "intervalMin": 5,
  "hot": [],
  "lastCycleOk": true,
  "lastError": null,
  "lastActions": null,
- "lastCapacity": {
-  "mode": "execute",
-  "count": 2,
-  "ok": 2,
-  "skipped": 0,
-  "failed": 0,
-  "items": [
-   "솜씨당 2026-12-26 13:30 [송파] 산타 헬로고양이 마들렌 6pc 40→6 (잔여 6)",
-   "솜씨당 2026-12-26 15:30 [송파] 산타 헬로고양이 마들렌 6pc 40→4 (잔여 4)"
-  ]
- },
+ "lastCapacity": null,
  "capacityMode": "execute",
- "durationSec": 142
+ "durationSec": 131
 }
