@@ -1,15 +1,25 @@
 {
- "updatedAt": "2026-12-14T11:43:42.145Z",
- "generatedAt": "12. 14. 오후 08:41",
- "snapshot": "2026-12-14_2041_monitor",
+ "updatedAt": "2026-12-14T11:51:36.359Z",
+ "generatedAt": "12. 14. 오후 08:48",
+ "snapshot": "2026-12-14_2048_monitor",
  "mode": "execute",
- "cycle": 6887,
+ "cycle": 6888,
  "intervalMin": 5,
  "hot": [],
  "lastCycleOk": true,
  "lastError": null,
  "lastActions": null,
- "lastCapacity": null,
+ "lastCapacity": {
+  "mode": "execute",
+  "count": 2,
+  "ok": 2,
+  "skipped": 0,
+  "failed": 0,
+  "items": [
+   "네이버 2026-12-25 15:30 [시즌Best] 풀패키지 크리스마스 휘낭시에 정원 10→8 (잔여 5)",
+   "네이버 2026-12-25 15:30 70분 산타 곰돌이마들렌 1인 정원 7→5 (잔여 5)"
+  ]
+ },
  "capacityMode": "execute",
- "durationSec": 131
+ "durationSec": 166
 }
