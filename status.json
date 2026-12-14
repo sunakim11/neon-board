@@ -1,9 +1,9 @@
 {
- "updatedAt": "2026-12-14T09:52:00.024Z",
- "generatedAt": "12. 14. 오후 06:49",
- "snapshot": "2026-12-14_1849_monitor",
+ "updatedAt": "2026-12-14T09:59:28.800Z",
+ "generatedAt": "12. 14. 오후 06:57",
+ "snapshot": "2026-12-14_1857_monitor",
  "mode": "execute",
- "cycle": 6872,
+ "cycle": 6873,
  "intervalMin": 5,
  "hot": [],
  "lastCycleOk": true,
@@ -16,9 +16,9 @@
   "skipped": 0,
   "failed": 0,
   "items": [
-   "솜씨당 2026-12-16 14:30 [잠실] 달콤쫀득 감정선 요거트 과일모찌 만들기 6→4 (잔여 4)"
+   "네이버 2026-12-25 17:30 [기념일추천] 크리스마스 휘낭시에 정원 10→8 (잔여 8)"
   ]
  },
  "capacityMode": "execute",
- "durationSec": 147
+ "durationSec": 142
 }
