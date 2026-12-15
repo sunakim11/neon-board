@@ -1,9 +1,9 @@
 {
- "updatedAt": "2026-12-15T01:08:41.418Z",
- "generatedAt": "12. 15. 오전 10:06",
- "snapshot": "2026-12-15_1006_monitor",
+ "updatedAt": "2026-12-15T01:16:27.536Z",
+ "generatedAt": "12. 15. 오전 10:13",
+ "snapshot": "2026-12-15_1013_monitor",
  "mode": "execute",
- "cycle": 6990,
+ "cycle": 6991,
  "intervalMin": 5,
  "hot": [],
  "lastCycleOk": true,
@@ -11,14 +11,17 @@
  "lastActions": null,
  "lastCapacity": {
   "mode": "execute",
-  "count": 1,
-  "ok": 1,
+  "count": 4,
+  "ok": 4,
   "skipped": 0,
   "failed": 0,
   "items": [
-   "솜씨당 2026-12-21 14:30 [잠실] 달콤쫀득 감정선 요거트 과일모찌 만들기 6→5 (잔여 5)"
+   "네이버 2026-12-21 14:30 70분 기념일빼낭시에 1인 정원 30→21 (잔여 21)",
+   "네이버 2026-12-21 14:30 60분 베이킹클래스 1인 (*1인 1체험 필수) 정원 30→21 (잔여 21)",
+   "네이버 2026-12-21 14:30 70분 산타 곰돌이마들렌 1인 정원 30→21 (잔여 21)",
+   "솜씨당 2026-12-21 14:30 [송파] 산타 헬로고양이 마들렌 6pc 40→21 (잔여 21)"
   ]
  },
  "capacityMode": "execute",
- "durationSec": 152
+ "durationSec": 159
 }
