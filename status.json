@@ -1,29 +1,15 @@
 {
- "updatedAt": "2026-12-15T01:46:33.767Z",
- "generatedAt": "12. 15. 오전 10:44",
- "snapshot": "2026-12-15_1044_monitor",
+ "updatedAt": "2026-12-15T01:53:44.024Z",
+ "generatedAt": "12. 15. 오전 10:51",
+ "snapshot": "2026-12-15_1051_monitor",
  "mode": "execute",
- "cycle": 6995,
+ "cycle": 6996,
  "intervalMin": 5,
  "hot": [],
  "lastCycleOk": true,
  "lastError": null,
  "lastActions": null,
- "lastCapacity": {
-  "mode": "execute",
-  "count": 6,
-  "ok": 6,
-  "skipped": 0,
-  "failed": 0,
-  "items": [
-   "솜씨당 2026-12-24 15:30 [송파] 풀패키지 크리스마스 휘낭시에 6pc 40→14 (잔여 14)",
-   "솜씨당 2026-12-25 13:30 [송파] 풀패키지 크리스마스 휘낭시에 6pc 40→12 (잔여 12)",
-   "솜씨당 2026-12-25 15:30 [송파] 풀패키지 크리스마스 휘낭시에 6pc 40→3 (잔여 3)",
-   "솜씨당 2026-12-25 17:30 [송파] 풀패키지 크리스마스 휘낭시에 6pc 40→10 (잔여 10)",
-   "솜씨당 2026-12-26 13:30 [송파] 풀패키지 크리스마스 휘낭시에 6pc 40→18 (잔여 18)",
-   "솜씨당 2026-12-26 15:30 [송파] 풀패키지 크리스마스 휘낭시에 6pc 40→16 (잔여 16)"
-  ]
- },
+ "lastCapacity": null,
  "capacityMode": "execute",
- "durationSec": 150
+ "durationSec": 125
 }
