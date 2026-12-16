@@ -1,9 +1,9 @@
 {
- "updatedAt": "2026-12-16T08:44:07.756Z",
- "generatedAt": "12. 16. 오후 05:41",
- "snapshot": "2026-12-16_1741_monitor",
+ "updatedAt": "2026-12-16T08:52:31.812Z",
+ "generatedAt": "12. 16. 오후 05:49",
+ "snapshot": "2026-12-16_1749_monitor",
  "mode": "execute",
- "cycle": 7124,
+ "cycle": 7125,
  "intervalMin": 5,
  "hot": [],
  "lastCycleOk": true,
@@ -11,15 +11,16 @@
  "lastActions": null,
  "lastCapacity": {
   "mode": "execute",
-  "count": 2,
-  "ok": 2,
+  "count": 3,
+  "ok": 3,
   "skipped": 0,
   "failed": 0,
   "items": [
-   "솜씨당 2026-12-26 13:30 [잠실] 풀패키지 크리스마스 헬로고양이 마들렌 6pc 10→6 (잔여 6)",
-   "솜씨당 2026-12-26 15:30 [잠실] 풀패키지 크리스마스 헬로고양이 마들렌 6pc 10→4 (잔여 4)"
+   "네이버 2026-12-18 14:30 70분 기념일빼낭시에 1인 정원 30→22 (잔여 22)",
+   "네이버 2026-12-18 14:30 60분 베이킹클래스 1인 (*1인 1체험 필수) 정원 30→22 (잔여 22)",
+   "네이버 2026-12-18 14:30 70분 산타 곰돌이마들렌 1인 정원 30→22 (잔여 22)"
   ]
  },
  "capacityMode": "execute",
- "durationSec": 164
+ "durationSec": 196
 }
