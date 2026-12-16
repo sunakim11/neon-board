@@ -1,11 +1,22 @@
 {
- "updatedAt": "2026-12-16T08:19:05.783Z",
- "generatedAt": "12. 16. 오후 05:08",
- "snapshot": "2026-12-16_1708_monitor",
- "mode": "execute",
- "cycle": 7121,
+ "updatedAt": "2026-12-16T08:28:15.659Z",
+ "generatedAt": "12. 16. 오후 05:25",
+ "snapshot": "2026-12-16_1725_monitor",
+ "mode": "stopped",
+ "cycle": 7122,
  "intervalMin": 5,
  "hot": [],
- "lastError": "  log: [\r |     '  - navigating to \"https://partner.booking.naver.com/bizes/1383645/biz-items\", waiting until \"domcontentloaded\"'\r |   ],\r |   name: 'TimeoutError'\r | }\r | Node.js v24.19.0\r",
- "lastCycleOk": false
+ "lastCycleOk": true,
+ "lastError": null,
+ "lastActions": null,
+ "lastCapacity": {
+  "mode": "dry-run",
+  "count": 2,
+  "items": [
+   "솜씨당 2026-12-26 13:30 [잠실] 풀패키지 크리스마스 헬로고양이 마들렌 6pc 10→6 (잔여 6)",
+   "솜씨당 2026-12-26 15:30 [잠실] 풀패키지 크리스마스 헬로고양이 마들렌 6pc 10→4 (잔여 4)"
+  ]
+ },
+ "capacityMode": "execute",
+ "durationSec": 182
 }
