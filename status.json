@@ -1,27 +1,15 @@
 {
- "updatedAt": "2026-12-16T15:59:25.609Z",
- "generatedAt": "12. 17. 오전 12:57",
- "snapshot": "2026-12-17_0057_monitor",
+ "updatedAt": "2026-12-16T16:06:23.605Z",
+ "generatedAt": "12. 17. 오전 01:04",
+ "snapshot": "2026-12-17_0104_monitor",
  "mode": "execute",
- "cycle": 7163,
+ "cycle": 7164,
  "intervalMin": 5,
  "hot": [],
  "lastCycleOk": true,
  "lastError": null,
  "lastActions": null,
- "lastCapacity": {
-  "mode": "execute",
-  "count": 4,
-  "ok": 4,
-  "skipped": 0,
-  "failed": 0,
-  "items": [
-   "네이버 2026-12-25 17:30 70분 산타 곰돌이마들렌 1인 정원 6→4 (잔여 4)",
-   "네이버 2026-12-25 17:30 [기념일추천] 크리스마스 휘낭시에 정원 6→4 (잔여 4)",
-   "솜씨당 2026-12-25 17:30 [송파] 풀패키지 크리스마스 휘낭시에 6pc 6→4 (잔여 4)",
-   "솜씨당 2026-12-25 17:30 [잠실] 크리스마스 산타 곰돌이 마들렌 6pc 6→4 (잔여 4)"
-  ]
- },
+ "lastCapacity": null,
  "capacityMode": "execute",
- "durationSec": 135
+ "durationSec": 112
 }
