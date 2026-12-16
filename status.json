@@ -1,24 +1,15 @@
 {
- "updatedAt": "2026-12-16T02:05:34.011Z",
- "generatedAt": "12. 16. 오전 11:00",
- "snapshot": "2026-12-16_1100_monitor",
+ "updatedAt": "2026-12-16T02:13:22.961Z",
+ "generatedAt": "12. 16. 오전 11:10",
+ "snapshot": "2026-12-16_1110_monitor",
  "mode": "execute",
- "cycle": 7111,
+ "cycle": 7112,
  "intervalMin": 5,
  "hot": [],
  "lastCycleOk": true,
  "lastError": null,
  "lastActions": null,
- "lastCapacity": {
-  "mode": "execute",
-  "count": 1,
-  "ok": 1,
-  "skipped": 0,
-  "failed": 0,
-  "items": [
-   "솜씨당 2026-12-25 17:30 [송파] 풀패키지 크리스마스 휘낭시에 6pc 10→8 (잔여 8)"
-  ]
- },
+ "lastCapacity": null,
  "capacityMode": "execute",
- "durationSec": 323
+ "durationSec": 153
 }
