@@ -1,11 +1,15 @@
 {
- "updatedAt": "2026-12-16T06:01:26.784Z",
- "generatedAt": "12. 16. 오후 02:50",
- "snapshot": "2026-12-16_1450_monitor",
+ "updatedAt": "2026-12-16T06:09:36.330Z",
+ "generatedAt": "12. 16. 오후 03:06",
+ "snapshot": "2026-12-16_1506_monitor",
  "mode": "execute",
- "cycle": 7116,
+ "cycle": 7117,
  "intervalMin": 5,
  "hot": [],
- "lastError": "page.waitForTimeout: Target page, context or browser has been closed\r |     at fetchNaver (C:\\Users\\김선아\\Desktop\\neon\\src\\naver\\fetch.mjs:22:14)\r |     at async file:///C:/Users/%EA%B9%80%EC%84%A0%EC%95%84/Desktop/neon/src/snapshot.mjs:13:1 {\r |   log: []\r | }\r | Node.js v24.19.0\r",
- "lastCycleOk": false
+ "lastCycleOk": true,
+ "lastError": null,
+ "lastActions": null,
+ "lastCapacity": null,
+ "capacityMode": "execute",
+ "durationSec": 182
 }
