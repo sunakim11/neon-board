@@ -1,9 +1,9 @@
 {
- "updatedAt": "2026-12-17T05:38:48.250Z",
- "generatedAt": "12. 17. 오후 02:36",
- "snapshot": "2026-12-17_1436_monitor",
+ "updatedAt": "2026-12-17T05:46:02.491Z",
+ "generatedAt": "12. 17. 오후 02:43",
+ "snapshot": "2026-12-17_1443_monitor",
  "mode": "execute",
- "cycle": 7280,
+ "cycle": 7281,
  "intervalMin": 5,
  "hot": [],
  "lastCycleOk": true,
@@ -11,14 +11,15 @@
  "lastActions": null,
  "lastCapacity": {
   "mode": "execute",
-  "count": 1,
-  "ok": 1,
+  "count": 2,
+  "ok": 2,
   "skipped": 0,
   "failed": 0,
   "items": [
-   "네이버 2026-12-25 19:30 [기념일추천] 크리스마스 휘낭시에 정원 12→10 (잔여 10)"
+   "네이버 2026-12-19 13:00 70분 기념일빼낭시에 1인 정원 22→20 (잔여 20)",
+   "네이버 2026-12-19 13:00 60분 베이킹클래스 1인 (*1인 1체험 필수) 정원 24→22 (잔여 20)"
   ]
  },
  "capacityMode": "execute",
- "durationSec": 124
+ "durationSec": 129
 }
