@@ -1,15 +1,40 @@
 {
- "updatedAt": "2026-12-17T12:59:40.403Z",
- "generatedAt": "12. 17. 오후 09:57",
- "snapshot": "2026-12-17_2157_monitor",
+ "updatedAt": "2026-12-17T13:07:47.437Z",
+ "generatedAt": "12. 17. 오후 10:04",
+ "snapshot": "2026-12-17_2204_monitor",
  "mode": "execute",
- "cycle": 7342,
+ "cycle": 7343,
  "intervalMin": 5,
  "hot": [],
  "lastCycleOk": true,
  "lastError": null,
- "lastActions": null,
- "lastCapacity": null,
+ "lastActions": {
+  "mode": "execute",
+  "count": 3,
+  "ok": 3,
+  "skipped": 0,
+  "failed": 0,
+  "items": [
+   "네이버 2026-12-25 11:30 풀패키지 크리스마스 산타키티 마들렌",
+   "네이버 2026-12-25 11:30 산타 키티 마들렌(12월 추천)",
+   "솜씨당 2026-12-25 11:30 [잠실] 풀패키지 크리스마스 헬로고양이 마들렌 6pc"
+  ]
+ },
+ "lastCapacity": {
+  "mode": "execute",
+  "count": 6,
+  "ok": 6,
+  "skipped": 0,
+  "failed": 0,
+  "items": [
+   "네이버 2026-12-25 11:30 [시즌Best] 풀패키지 크리스마스 휘낭시에 정원 10→8 (잔여 6)",
+   "네이버 2026-12-25 11:30 70분 산타 곰돌이마들렌 1인 정원 8→6 (잔여 6)",
+   "네이버 2026-12-25 11:30 [기념일추천] 크리스마스 휘낭시에 정원 10→8 (잔여 6)",
+   "솜씨당 2026-12-25 11:30 [잠실] 기념일 추천 크리스마스 휘낭시에 10→8 (잔여 6)",
+   "솜씨당 2026-12-25 11:30 [잠실] 크리스마스 산타 곰돌이 마들렌 6pc 8→6 (잔여 6)",
+   "솜씨당 2026-12-25 11:30 [송파] 풀패키지 크리스마스 휘낭시에 6pc 8→6 (잔여 6)"
+  ]
+ },
  "capacityMode": "execute",
- "durationSec": 132
+ "durationSec": 179
 }
