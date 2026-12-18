@@ -1,24 +1,15 @@
 {
- "updatedAt": "2026-12-18T03:54:30.865Z",
- "generatedAt": "12. 18. 오후 12:51",
- "snapshot": "2026-12-18_1251_monitor",
+ "updatedAt": "2026-12-18T04:01:57.077Z",
+ "generatedAt": "12. 18. 오후 12:59",
+ "snapshot": "2026-12-18_1259_monitor",
  "mode": "execute",
- "cycle": 7460,
+ "cycle": 7461,
  "intervalMin": 5,
  "hot": [],
  "lastCycleOk": true,
  "lastError": null,
  "lastActions": null,
- "lastCapacity": {
-  "mode": "execute",
-  "count": 1,
-  "ok": 1,
-  "skipped": 0,
-  "failed": 0,
-  "items": [
-   "네이버 2026-12-25 19:30 (NEW)크리스마스 스초생 케이크  2인 정원 24→12 (잔여 22, 1단위=2명)"
-  ]
- },
+ "lastCapacity": null,
  "capacityMode": "execute",
- "durationSec": 158
+ "durationSec": 141
 }
