@@ -1,15 +1,11 @@
 {
- "updatedAt": "2026-12-18T18:06:58.608Z",
+ "updatedAt": "2026-12-18T18:15:07.578Z",
  "generatedAt": "12. 19. 오전 03:04",
  "snapshot": "2026-12-19_0304_monitor",
  "mode": "execute",
- "cycle": 7570,
+ "cycle": 7571,
  "intervalMin": 5,
  "hot": [],
- "lastCycleOk": true,
- "lastError": null,
- "lastActions": null,
- "lastCapacity": null,
- "capacityMode": "execute",
- "durationSec": 142
+ "lastError": "  log: [\r |     '  - navigating to \"https://www.sssd.co.kr/host/home\", waiting until \"domcontentloaded\"'\r |   ],\r |   name: 'TimeoutError'\r | }\r | Node.js v24.19.0\r",
+ "lastCycleOk": false
 }
