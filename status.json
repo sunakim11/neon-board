@@ -1,24 +1,15 @@
 {
- "updatedAt": "2026-12-18T08:54:56.650Z",
- "generatedAt": "12. 18. 오후 05:52",
- "snapshot": "2026-12-18_1752_monitor",
+ "updatedAt": "2026-12-18T09:02:35.603Z",
+ "generatedAt": "12. 18. 오후 06:00",
+ "snapshot": "2026-12-18_1800_monitor",
  "mode": "execute",
- "cycle": 7499,
+ "cycle": 7500,
  "intervalMin": 5,
  "hot": [],
  "lastCycleOk": true,
  "lastError": null,
  "lastActions": null,
- "lastCapacity": {
-  "mode": "execute",
-  "count": 1,
-  "ok": 1,
-  "skipped": 0,
-  "failed": 0,
-  "items": [
-   "솜씨당 2026-12-25 11:30 [잠실] 기념일 추천 크리스마스 휘낭시에 8→6 (잔여 6)"
-  ]
- },
+ "lastCapacity": null,
  "capacityMode": "execute",
- "durationSec": 165
+ "durationSec": 139
 }
