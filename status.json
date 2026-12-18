@@ -1,11 +1,15 @@
 {
- "updatedAt": "2026-12-18T07:20:26.236Z",
- "generatedAt": "12. 18. 오후 04:11",
- "snapshot": "2026-12-18_1611_monitor",
+ "updatedAt": "2026-12-18T07:27:58.072Z",
+ "generatedAt": "12. 18. 오후 04:25",
+ "snapshot": "2026-12-18_1625_monitor",
  "mode": "execute",
- "cycle": 7487,
+ "cycle": 7488,
  "intervalMin": 5,
  "hot": [],
- "lastError": "    if (cl.status !== 200 || !Array.isArray(cl.data?.classList)) throw new Error('class list failed ' + cl.status);\r |                                                                        ^\r | Error: class list failed 502\r |     at fetchSssd (file:///C:/Users/%EA%B9%80%EC%84%A0%EC%95%84/Desktop/ne",
- "lastCycleOk": false
+ "lastCycleOk": true,
+ "lastError": null,
+ "lastActions": null,
+ "lastCapacity": null,
+ "capacityMode": "execute",
+ "durationSec": 146
 }
