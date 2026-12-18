@@ -1,24 +1,15 @@
 {
- "updatedAt": "2026-12-18T08:00:45.802Z",
- "generatedAt": "12. 18. 오후 04:57",
- "snapshot": "2026-12-18_1657_monitor",
+ "updatedAt": "2026-12-18T08:08:18.095Z",
+ "generatedAt": "12. 18. 오후 05:05",
+ "snapshot": "2026-12-18_1705_monitor",
  "mode": "execute",
- "cycle": 7492,
+ "cycle": 7493,
  "intervalMin": 5,
  "hot": [],
  "lastCycleOk": true,
  "lastError": null,
  "lastActions": null,
- "lastCapacity": {
-  "mode": "execute",
-  "count": 1,
-  "ok": 1,
-  "skipped": 0,
-  "failed": 0,
-  "items": [
-   "네이버 2026-12-19 14:00 (NEW) 키티 왁뿌 아그작 케이크 정원 12→10 (잔여 8)"
-  ]
- },
+ "lastCapacity": null,
  "capacityMode": "execute",
- "durationSec": 183
+ "durationSec": 146
 }
