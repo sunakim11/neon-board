@@ -1,24 +1,15 @@
 {
- "updatedAt": "2026-12-19T12:31:38.603Z",
- "generatedAt": "12. 19. 오후 09:28",
- "snapshot": "2026-12-19_2128_monitor",
+ "updatedAt": "2026-12-19T12:39:12.579Z",
+ "generatedAt": "12. 19. 오후 09:36",
+ "snapshot": "2026-12-19_2136_monitor",
  "mode": "execute",
- "cycle": 7711,
+ "cycle": 7712,
  "intervalMin": 5,
  "hot": [],
  "lastCycleOk": true,
  "lastError": null,
  "lastActions": null,
- "lastCapacity": {
-  "mode": "execute",
-  "count": 1,
-  "ok": 1,
-  "skipped": 0,
-  "failed": 0,
-  "items": [
-   "네이버 2026-12-25 21:30 [기념일추천] 크리스마스 휘낭시에 정원 18→16 (잔여 16)"
-  ]
- },
+ "lastCapacity": null,
  "capacityMode": "execute",
- "durationSec": 179
+ "durationSec": 148
 }
