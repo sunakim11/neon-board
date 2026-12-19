@@ -1,11 +1,15 @@
 {
- "updatedAt": "2026-12-19T14:52:58.822Z",
- "generatedAt": "12. 19. 오후 10:53",
- "snapshot": "2026-12-19_2253_monitor",
+ "updatedAt": "2026-12-19T15:00:08.320Z",
+ "generatedAt": "12. 19. 오후 11:58",
+ "snapshot": "2026-12-19_2358_monitor",
  "mode": "execute",
- "cycle": 7731,
+ "cycle": 7732,
  "intervalMin": 5,
  "hot": [],
- "lastError": "    if (page.url().includes('nid.naver.com')) throw new Error('네이버 로그인 필요 — 파트너센터가 로그인 화면(nidlogin)으로 이동됨. 작업용 Chrome 에서 네이버에 다시 로그인해 주세요.');\r |                                                     ^\r | Error: 네이버 로그인 필요 — 파트너센터가 로그인 화면(nidlogin)으로 이동됨. 작업용 Chrome 에서 네이버에 다시 로그인해 주세요.\r |     at fetch",
- "lastCycleOk": false
+ "lastCycleOk": true,
+ "lastError": null,
+ "lastActions": null,
+ "lastCapacity": null,
+ "capacityMode": "execute",
+ "durationSec": 124
 }
