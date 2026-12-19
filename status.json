@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-19T14:02:21.104Z",
+ "updatedAt": "2026-12-19T14:08:18.294Z",
  "generatedAt": "12. 19. 오후 10:53",
  "snapshot": "2026-12-19_2253_monitor",
  "mode": "execute",
- "cycle": 7723,
+ "cycle": 7724,
  "intervalMin": 5,
  "hot": [],
- "lastError": "  log: [\r |     '  - navigating to \"https://partner.booking.naver.com/bizes/1383645/biz-items\", waiting until \"domcontentloaded\"'\r |   ],\r |   name: 'TimeoutError'\r | }\r | Node.js v24.19.0\r",
+ "lastError": "    if (page.url().includes('nid.naver.com')) throw new Error('네이버 로그인 필요 — 파트너센터가 로그인 화면(nidlogin)으로 이동됨. 작업용 Chrome 에서 네이버에 다시 로그인해 주세요.');\r |                                                     ^\r | Error: 네이버 로그인 필요 — 파트너센터가 로그인 화면(nidlogin)으로 이동됨. 작업용 Chrome 에서 네이버에 다시 로그인해 주세요.\r |     at fetch",
  "lastCycleOk": false
 }
