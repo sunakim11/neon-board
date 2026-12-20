@@ -1,15 +1,29 @@
 {
- "updatedAt": "2026-12-20T15:09:10.150Z",
- "generatedAt": "12. 21. 오전 12:06",
- "snapshot": "2026-12-21_0006_monitor",
+ "updatedAt": "2026-12-20T15:16:37.348Z",
+ "generatedAt": "12. 21. 오전 12:14",
+ "snapshot": "2026-12-21_0014_monitor",
  "mode": "execute",
- "cycle": 7933,
+ "cycle": 7934,
  "intervalMin": 5,
  "hot": [],
  "lastCycleOk": true,
  "lastError": null,
  "lastActions": null,
- "lastCapacity": null,
+ "lastCapacity": {
+  "mode": "execute",
+  "count": 6,
+  "ok": 6,
+  "skipped": 0,
+  "failed": 0,
+  "items": [
+   "네이버 2026-12-21 14:30 70분 기념일빼낭시에 1인 정원 21→19 (잔여 19)",
+   "네이버 2026-12-21 14:30 [시즌Best] 풀패키지 크리스마스 휘낭시에 정원 20→19 (잔여 19)",
+   "네이버 2026-12-21 14:30 70분 산타 곰돌이마들렌 1인 정원 21→19 (잔여 19)",
+   "네이버 2026-12-21 14:30 80분 키티 빼빼로 휘낭시에 정원 20→19 (잔여 19)",
+   "네이버 2026-12-21 14:30 70분 하트휘낭시에 정원 20→19 (잔여 19)",
+   "네이버 2026-12-21 14:30 [기념일추천] 크리스마스 휘낭시에 정원 20→19 (잔여 19)"
+  ]
+ },
  "capacityMode": "execute",
- "durationSec": 139
+ "durationSec": 140
 }
