@@ -1,15 +1,24 @@
 {
- "updatedAt": "2026-12-21T00:35:22.333Z",
- "generatedAt": "12. 21. 오전 09:32",
- "snapshot": "2026-12-21_0932_monitor",
+ "updatedAt": "2026-12-21T00:43:47.064Z",
+ "generatedAt": "12. 21. 오전 09:40",
+ "snapshot": "2026-12-21_0940_monitor",
  "mode": "execute",
- "cycle": 8008,
+ "cycle": 8009,
  "intervalMin": 5,
  "hot": [],
  "lastCycleOk": true,
  "lastError": null,
- "lastActions": null,
+ "lastActions": {
+  "mode": "execute",
+  "count": 1,
+  "ok": 1,
+  "skipped": 0,
+  "failed": 0,
+  "items": [
+   "네이버 2026-12-25 18:00 [시즌한정] 크리스마스 케이크 페인팅(2인)"
+  ]
+ },
  "lastCapacity": null,
  "capacityMode": "execute",
- "durationSec": 159
+ "durationSec": 197
 }
