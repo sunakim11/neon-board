@@ -1,11 +1,24 @@
 {
- "updatedAt": "2026-12-21T07:02:59.878Z",
- "generatedAt": "12. 21. 오후 03:50",
- "snapshot": "2026-12-21_1550_monitor",
+ "updatedAt": "2026-12-21T08:24:02.703Z",
+ "generatedAt": "12. 21. 오후 05:20",
+ "snapshot": "2026-12-21_1720_monitor",
  "mode": "execute",
- "cycle": 8045,
+ "cycle": 8046,
  "intervalMin": 5,
  "hot": [],
- "lastError": "          ^\r | Error: 브라우저 데몬에 접속할 수 없습니다 (http://127.0.0.1:9222). 먼저 터미널에서  node src/browser.mjs  를 실행해 창을 켜두세요.\r |     at connectBrowser (file:///C:/Users/%EA%B9%80%EC%84%A0%EC%95%84/Desktop/neon/src/lib/browser.mjs:62:11)\r |     at async fetchSssd (file:///C:/Users/%EA%B9%80%EC%84%A0%EC%95%84/Des",
- "lastCycleOk": false
+ "lastCycleOk": true,
+ "lastError": null,
+ "lastActions": {
+  "mode": "execute",
+  "count": 1,
+  "ok": 1,
+  "skipped": 0,
+  "failed": 0,
+  "items": [
+   "네이버 2026-12-23 14:30 60분 달콤쫀득 과일모찌 만들기"
+  ]
+ },
+ "lastCapacity": null,
+ "capacityMode": "execute",
+ "durationSec": 346
 }
