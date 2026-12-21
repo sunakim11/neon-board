@@ -1,30 +1,11 @@
 {
- "updatedAt": "2026-12-21T09:45:43.782Z",
+ "updatedAt": "2026-12-21T09:54:59.406Z",
  "generatedAt": "12. 21. 오후 06:38",
  "snapshot": "2026-12-21_1838_monitor",
  "mode": "execute",
- "cycle": 8054,
+ "cycle": 8055,
  "intervalMin": 5,
  "hot": [],
- "lastCycleOk": true,
- "lastError": null,
- "lastActions": null,
- "lastCapacity": {
-  "mode": "execute",
-  "count": 7,
-  "ok": 7,
-  "skipped": 0,
-  "failed": 0,
-  "items": [
-   "네이버 2026-12-22 14:30 70분 기념일빼낭시에 1인 정원 22→20 (잔여 20)",
-   "네이버 2026-12-22 14:30 60분 베이킹클래스 1인 (*1인 1체험 필수) 정원 24→22 (잔여 20)",
-   "네이버 2026-12-22 14:30 70분 산타 곰돌이마들렌 1인 정원 22→20 (잔여 20)",
-   "네이버 2026-12-25 21:30 [시즌Best] 풀패키지 크리스마스 휘낭시에 정원 18→16 (잔여 14)",
-   "네이버 2026-12-25 21:30 [기념일추천] 크리스마스 휘낭시에 정원 16→14 (잔여 14)",
-   "네이버 2026-12-25 21:30 산타 키티 마들렌(12월 추천) 정원 8→6 (잔여 4)",
-   "네이버 2026-12-25 12:00 [시즌한정] 크리스마스 케이크 페인팅(2인) 정원 8→7 (잔여 5, 1단위=2명)"
-  ]
- },
- "capacityMode": "execute",
- "durationSec": 458
+ "lastError": "  log: [\r |     '  - navigating to \"https://partner.booking.naver.com/bizes/1383645/biz-items\", waiting until \"domcontentloaded\"'\r |   ],\r |   name: 'TimeoutError'\r | }\r | Node.js v24.19.0\r",
+ "lastCycleOk": false
 }
