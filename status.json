@@ -1,24 +1,11 @@
 {
- "updatedAt": "2026-12-21T02:49:35.519Z",
+ "updatedAt": "2026-12-21T02:55:09.020Z",
  "generatedAt": "12. 21. 오전 11:45",
  "snapshot": "2026-12-21_1145_monitor",
  "mode": "execute",
- "cycle": 8024,
+ "cycle": 8025,
  "intervalMin": 5,
  "hot": [],
- "lastCycleOk": true,
- "lastError": null,
- "lastActions": {
-  "mode": "execute",
-  "count": 1,
-  "ok": 1,
-  "skipped": 0,
-  "failed": 0,
-  "items": [
-   "네이버 2026-12-23 14:30 60분 달콤쫀득 과일모찌 만들기"
-  ]
- },
- "lastCapacity": null,
- "capacityMode": "execute",
- "durationSec": 224
+ "lastError": "  log: [\r |     '  - navigating to \"https://partner.booking.naver.com/bizes/1383645/biz-items\", waiting until \"domcontentloaded\"'\r |   ],\r |   name: 'Error'\r | }\r | Node.js v24.19.0\r",
+ "lastCycleOk": false
 }
