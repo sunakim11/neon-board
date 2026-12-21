@@ -1,17 +1,4 @@
 {
- "updatedAt": "2026-12-21T13:20:56.130Z",
- "active": [
-  {
-   "key": "apply",
-   "title": "[긴급] 자동 마감 쓰기 실패 — 수동 확인 필요",
-   "since": "2026-12-21T11:31:33.340Z",
-   "detail": " 없습니다 (http://127.0.0.1:9222). 먼저 터미널에서  node src/browser.mjs  를 실행해 창을 켜두세요.\r\n    at connectBrowser (file:///C:/Users/%EA%B9%80%EC%84%A0%EC%95%84/Desktop/neon/src/lib/browser.mjs:62:11)\r\n    at async file:///C:/Users/%EA%B9%80%EC%84%A0%EC%95%84/Desktop/neon/src/apply.mjs:52:11\r\n\r\nNode.js v24.19.0\r\n"
-  },
-  {
-   "key": "snapshot",
-   "title": "[긴급] 플랫폼 조회 연속 실패 — 프로그램/플랫폼 확인 필요",
-   "since": "2026-12-21T12:03:39.441Z",
-   "detail": "  log: [\r |     '  - navigating to \"https://partner.booking.naver.com/bizes/1383645/biz-items\", waiting until \"domcontentloaded\"'\r |   ],\r |   name: 'TimeoutError'\r | }\r | Node.js v24.19.0\r"
-  }
- ]
+ "updatedAt": "2026-12-21T13:28:18.331Z",
+ "active": []
 }
