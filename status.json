@@ -1,15 +1,24 @@
 {
- "updatedAt": "2026-12-22T03:19:12.706Z",
- "generatedAt": "12. 22. 오후 12:16",
- "snapshot": "2026-12-22_1216_monitor",
+ "updatedAt": "2026-12-22T03:26:58.341Z",
+ "generatedAt": "12. 22. 오후 12:24",
+ "snapshot": "2026-12-22_1224_monitor",
  "mode": "execute",
- "cycle": 8170,
+ "cycle": 8171,
  "intervalMin": 5,
  "hot": [],
  "lastCycleOk": true,
  "lastError": null,
  "lastActions": null,
- "lastCapacity": null,
+ "lastCapacity": {
+  "mode": "execute",
+  "count": 1,
+  "ok": 1,
+  "skipped": 0,
+  "failed": 0,
+  "items": [
+   "솜씨당 2026-12-22 16:00 [잠실][송파] 왁뿌 아그작 케이크 1box 만들기 6→4 (잔여 4)"
+  ]
+ },
  "capacityMode": "execute",
- "durationSec": 139
+ "durationSec": 158
 }
