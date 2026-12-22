@@ -1,11 +1,28 @@
 {
- "updatedAt": "2026-12-22T13:35:34.083Z",
- "generatedAt": "12. 22. 오후 06:07",
- "snapshot": "2026-12-22_1807_monitor",
+ "updatedAt": "2026-12-22T13:43:00.420Z",
+ "generatedAt": "12. 22. 오후 10:40",
+ "snapshot": "2026-12-22_2240_monitor",
  "mode": "execute",
- "cycle": 8218,
+ "cycle": 8219,
  "intervalMin": 5,
  "hot": [],
- "lastError": "    if (page.url().includes('nid.naver.com')) throw new Error('네이버 로그인 필요 — 파트너센터가 로그인 화면(nidlogin)으로 이동됨. 작업용 Chrome 에서 네이버에 다시 로그인해 주세요.');\r |                                                     ^\r | Error: 네이버 로그인 필요 — 파트너센터가 로그인 화면(nidlogin)으로 이동됨. 작업용 Chrome 에서 네이버에 다시 로그인해 주세요.\r |     at fetch",
- "lastCycleOk": false
+ "lastCycleOk": true,
+ "lastError": null,
+ "lastActions": null,
+ "lastCapacity": {
+  "mode": "execute",
+  "count": 5,
+  "ok": 5,
+  "skipped": 0,
+  "failed": 0,
+  "items": [
+   "네이버 2026-12-24 17:30 [시즌Best] 풀패키지 크리스마스 휘낭시에 정원 20→18 (잔여 18)",
+   "네이버 2026-12-24 17:30 [기념일추천] 크리스마스 휘낭시에 정원 20→18 (잔여 18)",
+   "네이버 2026-12-28 14:30 70분 기념일빼낭시에 1인 정원 30→23 (잔여 23)",
+   "네이버 2026-12-28 14:30 60분 베이킹클래스 1인 (*1인 1체험 필수) 정원 30→23 (잔여 23)",
+   "네이버 2026-12-28 14:30 70분 산타 곰돌이마들렌 1인 정원 30→23 (잔여 23)"
+  ]
+ },
+ "capacityMode": "execute",
+ "durationSec": 131
 }
