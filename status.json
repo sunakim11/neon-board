@@ -1,28 +1,15 @@
 {
- "updatedAt": "2026-12-22T13:43:00.420Z",
- "generatedAt": "12. 22. 오후 10:40",
- "snapshot": "2026-12-22_2240_monitor",
+ "updatedAt": "2026-12-22T13:50:02.708Z",
+ "generatedAt": "12. 22. 오후 10:48",
+ "snapshot": "2026-12-22_2248_monitor",
  "mode": "execute",
- "cycle": 8219,
+ "cycle": 8220,
  "intervalMin": 5,
  "hot": [],
  "lastCycleOk": true,
  "lastError": null,
  "lastActions": null,
- "lastCapacity": {
-  "mode": "execute",
-  "count": 5,
-  "ok": 5,
-  "skipped": 0,
-  "failed": 0,
-  "items": [
-   "네이버 2026-12-24 17:30 [시즌Best] 풀패키지 크리스마스 휘낭시에 정원 20→18 (잔여 18)",
-   "네이버 2026-12-24 17:30 [기념일추천] 크리스마스 휘낭시에 정원 20→18 (잔여 18)",
-   "네이버 2026-12-28 14:30 70분 기념일빼낭시에 1인 정원 30→23 (잔여 23)",
-   "네이버 2026-12-28 14:30 60분 베이킹클래스 1인 (*1인 1체험 필수) 정원 30→23 (잔여 23)",
-   "네이버 2026-12-28 14:30 70분 산타 곰돌이마들렌 1인 정원 30→23 (잔여 23)"
-  ]
- },
+ "lastCapacity": null,
  "capacityMode": "execute",
- "durationSec": 131
+ "durationSec": 115
 }
