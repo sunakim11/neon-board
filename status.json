@@ -1,30 +1,11 @@
 {
- "updatedAt": "2026-12-22T04:59:03.346Z",
+ "updatedAt": "2026-12-22T05:07:59.125Z",
  "generatedAt": "12. 22. 오후 01:56",
  "snapshot": "2026-12-22_1356_monitor",
  "mode": "execute",
- "cycle": 8183,
+ "cycle": 8184,
  "intervalMin": 5,
  "hot": [],
- "lastCycleOk": true,
- "lastError": null,
- "lastActions": null,
- "lastCapacity": {
-  "mode": "execute",
-  "count": 7,
-  "ok": 7,
-  "skipped": 0,
-  "failed": 0,
-  "items": [
-   "네이버 2026-12-22 14:30 70분 기념일빼낭시에 1인 정원 20→17 (잔여 17)",
-   "네이버 2026-12-22 14:30 [시즌Best] 풀패키지 크리스마스 휘낭시에 정원 20→19 (잔여 17)",
-   "네이버 2026-12-22 14:30 60분 베이킹클래스 1인 (*1인 1체험 필수) 정원 22→19 (잔여 17)",
-   "네이버 2026-12-22 14:30 80분 키티 빼빼로 휘낭시에 정원 20→17 (잔여 17)",
-   "네이버 2026-12-22 14:30 산타 키티 마들렌(12월 추천) 정원 20→17 (잔여 17)",
-   "네이버 2026-12-22 14:30 70분 하트휘낭시에 정원 20→17 (잔여 17)",
-   "네이버 2026-12-22 14:30 [기념일추천] 크리스마스 휘낭시에 정원 20→17 (잔여 17)"
-  ]
- },
- "capacityMode": "execute",
- "durationSec": 165
+ "lastError": "          ^\r | Error: 브라우저 데몬에 접속할 수 없습니다 (http://127.0.0.1:9222). 먼저 터미널에서  node src/browser.mjs  를 실행해 창을 켜두세요.\r |     at connectBrowser (file:///C:/Users/%EA%B9%80%EC%84%A0%EC%95%84/Desktop/neon/src/lib/browser.mjs:62:11)\r |     at async fetchSssd (file:///C:/Users/%EA%B9%80%EC%84%A0%EC%95%84/Des",
+ "lastCycleOk": false
 }
