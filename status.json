@@ -1,9 +1,9 @@
 {
- "updatedAt": "2026-12-22T23:41:53.653Z",
+ "updatedAt": "2026-12-22T23:47:23.303Z",
  "generatedAt": "12. 23. 오전 08:33",
  "snapshot": "2026-12-23_0833_monitor",
  "mode": "execute",
- "cycle": 8302,
+ "cycle": 8303,
  "intervalMin": 5,
  "hot": [],
  "lastError": "  log: [\r |     '  - navigating to \"https://partner.booking.naver.com/bizes/1383645/biz-items\", waiting until \"domcontentloaded\"'\r |   ],\r |   name: 'Error'\r | }\r | Node.js v24.19.0\r",
