@@ -1,24 +1,11 @@
 {
- "updatedAt": "2026-12-22T23:36:19.664Z",
+ "updatedAt": "2026-12-22T23:41:53.653Z",
  "generatedAt": "12. 23. 오전 08:33",
  "snapshot": "2026-12-23_0833_monitor",
  "mode": "execute",
- "cycle": 8301,
+ "cycle": 8302,
  "intervalMin": 5,
  "hot": [],
- "lastCycleOk": true,
- "lastError": null,
- "lastActions": null,
- "lastCapacity": {
-  "mode": "execute",
-  "count": 1,
-  "ok": 1,
-  "skipped": 0,
-  "failed": 0,
-  "items": [
-   "네이버 2026-12-25 21:30 [시즌Best] 풀패키지 크리스마스 휘낭시에 정원 14→12 (잔여 10)"
-  ]
- },
- "capacityMode": "execute",
- "durationSec": 169
+ "lastError": "  log: [\r |     '  - navigating to \"https://partner.booking.naver.com/bizes/1383645/biz-items\", waiting until \"domcontentloaded\"'\r |   ],\r |   name: 'Error'\r | }\r | Node.js v24.19.0\r",
+ "lastCycleOk": false
 }
