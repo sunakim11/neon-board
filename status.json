@@ -1,26 +1,15 @@
 {
- "updatedAt": "2026-12-22T15:15:50.163Z",
- "generatedAt": "12. 23. 오전 12:13",
- "snapshot": "2026-12-23_0013_monitor",
+ "updatedAt": "2026-12-22T15:22:53.010Z",
+ "generatedAt": "12. 23. 오전 12:20",
+ "snapshot": "2026-12-23_0020_monitor",
  "mode": "execute",
- "cycle": 8232,
+ "cycle": 8233,
  "intervalMin": 5,
  "hot": [],
  "lastCycleOk": true,
  "lastError": null,
  "lastActions": null,
- "lastCapacity": {
-  "mode": "execute",
-  "count": 3,
-  "ok": 3,
-  "skipped": 0,
-  "failed": 0,
-  "items": [
-   "네이버 2027-01-03 14:00 70분 기념일빼낭시에 1인 정원 30→22 (잔여 22)",
-   "네이버 2027-01-03 14:00 60분 베이킹클래스 1인 (*1인 1체험 필수) 정원 30→22 (잔여 22)",
-   "네이버 2027-01-03 14:00 70분 산타 곰돌이마들렌 1인 정원 30→24 (잔여 22)"
-  ]
- },
+ "lastCapacity": null,
  "capacityMode": "execute",
- "durationSec": 132
+ "durationSec": 117
 }
