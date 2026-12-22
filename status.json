@@ -1,25 +1,15 @@
 {
- "updatedAt": "2026-12-22T14:33:21.078Z",
- "generatedAt": "12. 22. 오후 11:31",
- "snapshot": "2026-12-22_2331_monitor",
+ "updatedAt": "2026-12-22T14:40:26.133Z",
+ "generatedAt": "12. 22. 오후 11:38",
+ "snapshot": "2026-12-22_2338_monitor",
  "mode": "execute",
- "cycle": 8226,
+ "cycle": 8227,
  "intervalMin": 5,
  "hot": [],
  "lastCycleOk": true,
  "lastError": null,
- "lastActions": {
-  "mode": "execute",
-  "count": 2,
-  "ok": 2,
-  "skipped": 0,
-  "failed": 0,
-  "items": [
-   "네이버 2026-12-25 15:00 60분 크리스마스 케이크 페인팅",
-   "네이버 2026-12-25 18:00 60분 크리스마스 케이크 페인팅"
-  ]
- },
+ "lastActions": null,
  "lastCapacity": null,
  "capacityMode": "execute",
- "durationSec": 143
+ "durationSec": 118
 }
