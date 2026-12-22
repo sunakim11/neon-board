@@ -1,11 +1,26 @@
 {
- "updatedAt": "2026-12-22T05:07:59.125Z",
- "generatedAt": "12. 22. 오후 01:56",
- "snapshot": "2026-12-22_1356_monitor",
+ "updatedAt": "2026-12-22T05:15:51.434Z",
+ "generatedAt": "12. 22. 오후 02:13",
+ "snapshot": "2026-12-22_1413_monitor",
  "mode": "execute",
- "cycle": 8184,
+ "cycle": 8185,
  "intervalMin": 5,
  "hot": [],
- "lastError": "          ^\r | Error: 브라우저 데몬에 접속할 수 없습니다 (http://127.0.0.1:9222). 먼저 터미널에서  node src/browser.mjs  를 실행해 창을 켜두세요.\r |     at connectBrowser (file:///C:/Users/%EA%B9%80%EC%84%A0%EC%95%84/Desktop/neon/src/lib/browser.mjs:62:11)\r |     at async fetchSssd (file:///C:/Users/%EA%B9%80%EC%84%A0%EC%95%84/Des",
- "lastCycleOk": false
+ "lastCycleOk": true,
+ "lastError": null,
+ "lastActions": null,
+ "lastCapacity": {
+  "mode": "execute",
+  "count": 3,
+  "ok": 3,
+  "skipped": 0,
+  "failed": 0,
+  "items": [
+   "네이버 2026-12-25 21:30 [시즌Best] 풀패키지 크리스마스 휘낭시에 정원 16→14 (잔여 12)",
+   "네이버 2026-12-25 21:30 [기념일추천] 크리스마스 휘낭시에 정원 14→12 (잔여 12)",
+   "네이버 2026-12-25 21:30 풀패키지 크리스마스 산타키티 마들렌 정원 6→4 (잔여 2)"
+  ]
+ },
+ "capacityMode": "execute",
+ "durationSec": 163
 }
