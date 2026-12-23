@@ -1,26 +1,15 @@
 {
- "updatedAt": "2026-12-23T14:06:15.694Z",
- "generatedAt": "12. 23. 오후 11:02",
- "snapshot": "2026-12-23_2302_monitor",
+ "updatedAt": "2026-12-23T14:21:34.545Z",
+ "generatedAt": "12. 23. 오후 11:18",
+ "snapshot": "2026-12-23_2318_monitor",
  "mode": "execute",
- "cycle": 8363,
+ "cycle": 8364,
  "intervalMin": 5,
  "hot": [],
  "lastCycleOk": true,
  "lastError": null,
  "lastActions": null,
- "lastCapacity": {
-  "mode": "execute",
-  "count": 3,
-  "ok": 3,
-  "skipped": 0,
-  "failed": 0,
-  "items": [
-   "솜씨당 2026-12-24 13:30 [잠실] 크리스마스 산타 곰돌이 마들렌 6pc 9→7 (잔여 7)",
-   "솜씨당 2026-12-24 15:00 [잠실] 크리스마스 케이크 페인팅 (둘이서 하나) 6→5 (잔여 6)",
-   "솜씨당 2026-12-25 16:30 [잠실] 크리스마스 스초생 케이크 만들기 클래스 8→6 (잔여 4)"
-  ]
- },
+ "lastCapacity": null,
  "capacityMode": "execute",
- "durationSec": 237
+ "durationSec": 608
 }
