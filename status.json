@@ -1,26 +1,15 @@
 {
- "updatedAt": "2026-12-23T16:07:06.601Z",
- "generatedAt": "12. 24. 오전 01:04",
- "snapshot": "2026-12-24_0104_monitor",
+ "updatedAt": "2026-12-23T16:15:35.364Z",
+ "generatedAt": "12. 24. 오전 01:12",
+ "snapshot": "2026-12-24_0112_monitor",
  "mode": "execute",
- "cycle": 8366,
+ "cycle": 8367,
  "intervalMin": 5,
  "hot": [],
  "lastCycleOk": true,
  "lastError": null,
  "lastActions": null,
- "lastCapacity": {
-  "mode": "execute",
-  "count": 3,
-  "ok": 3,
-  "skipped": 0,
-  "failed": 0,
-  "items": [
-   "네이버 2026-12-24 15:00 [시즌한정] 크리스마스 케이크 페인팅(2인) 정원 10→9 (잔여 4, 1단위=2명)",
-   "네이버 2026-12-25 21:00 60분 크리스마스 케이크 페인팅 정원 22→20 (잔여 16)",
-   "솜씨당 2026-12-24 15:00 [잠실] 크리스마스 케이크 페인팅 (둘이서 하나) 5→4 (잔여 4)"
-  ]
- },
+ "lastCapacity": null,
  "capacityMode": "execute",
- "durationSec": 200
+ "durationSec": 193
 }
