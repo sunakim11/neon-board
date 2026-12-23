@@ -1,15 +1,11 @@
 {
- "updatedAt": "2026-12-23T01:52:31.003Z",
- "generatedAt": "12. 23. 오전 10:49",
- "snapshot": "2026-12-23_1049_monitor",
+ "updatedAt": "2026-12-23T02:02:20.663Z",
+ "generatedAt": "12. 23. 오전 10:55",
+ "snapshot": "2026-12-23_1055_auto-refresh",
  "mode": "execute",
- "cycle": 8323,
+ "cycle": 8324,
  "intervalMin": 5,
  "hot": [],
- "lastCycleOk": true,
- "lastError": null,
- "lastActions": null,
- "lastCapacity": null,
- "capacityMode": "execute",
- "durationSec": 177
+ "lastError": "    at naverPartnerGet (C:\\Users\\김선아\\Desktop\\neon\\src\\lib\\api.mjs:16:15)\r |     at fetchNaver (C:\\Users\\김선아\\Desktop\\neon\\src\\naver\\fetch.mjs:70:25)\r |     at async file:///C:/Users/%EA%B9%80%EC%84%A0%EC%95%84/Desktop/neon/src/snapshot.mjs:13:1 {\r |   log: []\r | }\r | Node.js v24.19.0\r",
+ "lastCycleOk": false
 }
