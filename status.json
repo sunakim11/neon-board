@@ -1,11 +1,25 @@
 {
- "updatedAt": "2026-12-23T01:11:42.722Z",
- "generatedAt": "12. 23. 오전 08:33",
- "snapshot": "2026-12-23_0833_monitor",
+ "updatedAt": "2026-12-23T01:20:02.671Z",
+ "generatedAt": "12. 23. 오전 10:17",
+ "snapshot": "2026-12-23_1017_monitor",
  "mode": "execute",
- "cycle": 8318,
+ "cycle": 8319,
  "intervalMin": 5,
  "hot": [],
- "lastError": "    at naverGet (C:\\Users\\김선아\\Desktop\\neon\\src\\lib\\api.mjs:5:15)\r |     at fetchNaver (C:\\Users\\김선아\\Desktop\\neon\\src\\naver\\fetch.mjs:55:27)\r |     at async file:///C:/Users/%EA%B9%80%EC%84%A0%EC%95%84/Desktop/neon/src/snapshot.mjs:13:1 {\r |   log: []\r | }\r | Node.js v24.19.0\r",
- "lastCycleOk": false
+ "lastCycleOk": true,
+ "lastError": null,
+ "lastActions": null,
+ "lastCapacity": {
+  "mode": "execute",
+  "count": 2,
+  "ok": 2,
+  "skipped": 0,
+  "failed": 0,
+  "items": [
+   "네이버 2026-12-25 21:00 [시즌한정] 크리스마스 케이크 페인팅(2인) 정원 11→10 (잔여 18, 1단위=2명)",
+   "솜씨당 2026-12-25 16:30 [잠실] 크리스마스 스초생 케이크 만들기 클래스 10→8 (잔여 6)"
+  ]
+ },
+ "capacityMode": "execute",
+ "durationSec": 176
 }
