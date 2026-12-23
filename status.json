@@ -1,11 +1,34 @@
 {
- "updatedAt": "2026-12-23T19:36:23.760Z",
- "generatedAt": "12. 24. 오전 04:21",
- "snapshot": "2026-12-24_0421_monitor",
+ "updatedAt": "2026-12-23T19:46:26.822Z",
+ "generatedAt": "12. 24. 오전 04:41",
+ "snapshot": "2026-12-24_0441_monitor",
  "mode": "execute",
- "cycle": 8390,
+ "cycle": 8391,
  "intervalMin": 5,
  "hot": [],
- "lastError": "          ^\r | Error: 브라우저 데몬에 접속할 수 없습니다 (http://127.0.0.1:9222). 먼저 터미널에서  node src/browser.mjs  를 실행해 창을 켜두세요.\r |     at connectBrowser (file:///C:/Users/%EA%B9%80%EC%84%A0%EC%95%84/Desktop/neon/src/lib/browser.mjs:62:11)\r |     at async fetchSssd (file:///C:/Users/%EA%B9%80%EC%84%A0%EC%95%84/Des",
- "lastCycleOk": false
+ "lastCycleOk": true,
+ "lastError": null,
+ "lastActions": {
+  "mode": "execute",
+  "count": 1,
+  "ok": 1,
+  "skipped": 0,
+  "failed": 0,
+  "items": [
+   "네이버 2026-12-25 17:30 [시즌Best] 풀패키지 크리스마스 휘낭시에"
+  ]
+ },
+ "lastCapacity": {
+  "mode": "execute",
+  "count": 2,
+  "ok": 2,
+  "skipped": 0,
+  "failed": 0,
+  "items": [
+   "네이버 2026-12-24 18:00 [시즌한정] 크리스마스 케이크 페인팅(2인) 정원 11→10 (잔여 16, 1단위=2명)",
+   "솜씨당 2026-12-24 18:00 [잠실] 크리스마스 케이크 페인팅 (둘이서 하나) 10→9 (잔여 16)"
+  ]
+ },
+ "capacityMode": "execute",
+ "durationSec": 292
 }
