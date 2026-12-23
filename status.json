@@ -1,11 +1,15 @@
 {
- "updatedAt": "2026-12-23T06:08:40.468Z",
- "generatedAt": "12. 23. 오후 02:22",
- "snapshot": "2026-12-23_1422_monitor",
+ "updatedAt": "2026-12-23T06:16:24.608Z",
+ "generatedAt": "12. 23. 오후 03:14",
+ "snapshot": "2026-12-23_1514_monitor",
  "mode": "execute",
- "cycle": 8351,
+ "cycle": 8352,
  "intervalMin": 5,
  "hot": [],
- "lastError": "[솜씨당] 클래스 25개 | [솜씨당] 2026-12 일정 1832건 | [솜씨당] 2027-01 일정 1767건 | [솜씨당] 2027-02 일정 1596건 | [솜씨당] 결제내역 92건 (2026-12-16~2027-02-06 수업일 기준) · 옵션 새로 조회 1건 | REPORT → C:\\Users\\김선아\\Desktop\\neon\\data\\snapshots\\2026-12-23_1438_monitor\\REPORT.md",
- "lastCycleOk": false
+ "lastCycleOk": true,
+ "lastError": null,
+ "lastActions": null,
+ "lastCapacity": null,
+ "capacityMode": "execute",
+ "durationSec": 148
 }
