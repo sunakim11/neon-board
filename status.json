@@ -1,11 +1,24 @@
 {
- "updatedAt": "2026-12-23T02:02:20.663Z",
- "generatedAt": "12. 23. 오전 10:55",
- "snapshot": "2026-12-23_1055_auto-refresh",
+ "updatedAt": "2026-12-23T02:10:23.262Z",
+ "generatedAt": "12. 23. 오전 11:08",
+ "snapshot": "2026-12-23_1108_monitor",
  "mode": "execute",
- "cycle": 8324,
+ "cycle": 8325,
  "intervalMin": 5,
  "hot": [],
- "lastError": "    at naverPartnerGet (C:\\Users\\김선아\\Desktop\\neon\\src\\lib\\api.mjs:16:15)\r |     at fetchNaver (C:\\Users\\김선아\\Desktop\\neon\\src\\naver\\fetch.mjs:70:25)\r |     at async file:///C:/Users/%EA%B9%80%EC%84%A0%EC%95%84/Desktop/neon/src/snapshot.mjs:13:1 {\r |   log: []\r | }\r | Node.js v24.19.0\r",
- "lastCycleOk": false
+ "lastCycleOk": true,
+ "lastError": null,
+ "lastActions": {
+  "mode": "execute",
+  "count": 1,
+  "ok": 1,
+  "skipped": 0,
+  "failed": 0,
+  "items": [
+   "네이버 2026-12-25 15:30 [시즌Best] 풀패키지 크리스마스 휘낭시에"
+  ]
+ },
+ "lastCapacity": null,
+ "capacityMode": "execute",
+ "durationSec": 159
 }
