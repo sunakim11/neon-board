@@ -1,24 +1,15 @@
 {
- "updatedAt": "2026-12-24T17:22:00.680Z",
- "generatedAt": "12. 25. 오전 02:20",
- "snapshot": "2026-12-25_0220_monitor",
+ "updatedAt": "2026-12-24T17:29:01.611Z",
+ "generatedAt": "12. 25. 오전 02:27",
+ "snapshot": "2026-12-25_0227_monitor",
  "mode": "execute",
- "cycle": 8517,
+ "cycle": 8518,
  "intervalMin": 5,
  "hot": [],
  "lastCycleOk": true,
  "lastError": null,
  "lastActions": null,
- "lastCapacity": {
-  "mode": "execute",
-  "count": 1,
-  "ok": 1,
-  "skipped": 0,
-  "failed": 0,
-  "items": [
-   "솜씨당 2026-12-25 16:30 [잠실] 크리스마스 스초생 케이크 만들기 클래스 12→10 (잔여 4)"
-  ]
- },
+ "lastCapacity": null,
  "capacityMode": "execute",
- "durationSec": 123
+ "durationSec": 116
 }
