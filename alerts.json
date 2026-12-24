@@ -1,4 +1,11 @@
 {
- "updatedAt": "2026-12-24T07:26:02.770Z",
- "active": []
+ "updatedAt": "2026-12-24T07:33:22.803Z",
+ "active": [
+  {
+   "key": "login",
+   "title": "[긴급] 네이버/솜씨당 로그인 끊김 — 작업용 Chrome 에서 재로그인 필요",
+   "since": "2026-12-24T07:33:22.691Z",
+   "detail": "    at async file:///C:/Users/%EA%B9%80%EC%84%A0%EC%95%84/Desktop/neon/src/snapshot.mjs:14:1 | Error: 솜씨당 자동 복구 실패 (현재 https://www.sssd.co.kr/host/login?redirection=%2Fhome). 네이버 로그인이 풀렸을 수 있음 → 데몬 창에서 네이버 로그인 후 작가웹 로그인 필요 |     at ensureSssdLogin (file:///C:/Users/%EA%B9%80%EC%84%A0%EC%95%84/Desktop/neon/src/sssd/fetch.mjs:49:63) |     at async openSssdHost (file:///C:/Users/%EA%B9%80%EC%84%A0%EC%95%84/Desktop/neon/src/sssd/fetch.mjs:62:5) |     at async fetchSssd (file:///C:/Users/%EA%B9%80%EC"
+  }
+ ]
 }
