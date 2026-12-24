@@ -1,11 +1,15 @@
 {
- "updatedAt": "2026-12-24T13:45:27.677Z",
- "generatedAt": "12. 24. 오후 10:36",
- "snapshot": "2026-12-24_2236_monitor",
+ "updatedAt": "2026-12-24T13:52:46.690Z",
+ "generatedAt": "12. 24. 오후 10:50",
+ "snapshot": "2026-12-24_2250_monitor",
  "mode": "execute",
- "cycle": 8487,
+ "cycle": 8488,
  "intervalMin": 5,
  "hot": [],
- "lastError": "→ C:\\Users\\김선아\\Desktop\\neon\\data\\snapshots\\2026-12-24_2244_monitor | [감정선프로젝트베이킹 잠실송리단길점] 상품 26개 | page.evaluate: TypeError: Failed to fetch |     at naverGet (C:\\Users\\김선아\\Desktop\\neon\\src\\lib\\api.mjs:5:15) |     at fetchNaver (C:\\Users\\김선아\\Desktop\\neon\\src\\naver\\fetch.mjs:44:26) |     at async fil",
- "lastCycleOk": false
+ "lastCycleOk": true,
+ "lastError": null,
+ "lastActions": null,
+ "lastCapacity": null,
+ "capacityMode": "execute",
+ "durationSec": 129
 }
