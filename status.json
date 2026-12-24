@@ -1,27 +1,15 @@
 {
- "updatedAt": "2026-12-24T11:49:40.706Z",
- "generatedAt": "12. 24. 오후 08:44",
- "snapshot": "2026-12-24_2044_monitor",
+ "updatedAt": "2026-12-24T11:58:40.117Z",
+ "generatedAt": "12. 24. 오후 08:54",
+ "snapshot": "2026-12-24_2054_monitor",
  "mode": "execute",
- "cycle": 8477,
+ "cycle": 8478,
  "intervalMin": 5,
  "hot": [],
  "lastCycleOk": true,
  "lastError": null,
- "lastActions": {
-  "mode": "execute",
-  "count": 4,
-  "ok": 4,
-  "skipped": 0,
-  "failed": 0,
-  "items": [
-   "네이버 2026-12-25 13:30 [시즌Best] 풀패키지 크리스마스 휘낭시에",
-   "네이버 2026-12-25 15:00 [시즌한정] 크리스마스 케이크 페인팅(2인)",
-   "네이버 2026-12-25 15:00 60분 크리스마스 케이크 페인팅(1인)",
-   "솜씨당 2026-12-25 15:00 [잠실] 크리스마스 케이크 페인팅 (둘이서 하나)"
-  ]
- },
+ "lastActions": null,
  "lastCapacity": null,
  "capacityMode": "execute",
- "durationSec": 293
+ "durationSec": 230
 }
