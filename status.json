@@ -1,11 +1,15 @@
 {
- "updatedAt": "2026-12-24T08:25:25.177Z",
- "generatedAt": "12. 24. 오후 05:15",
- "snapshot": "2026-12-24_1715_monitor",
+ "updatedAt": "2026-12-24T08:32:53.859Z",
+ "generatedAt": "12. 24. 오후 05:30",
+ "snapshot": "2026-12-24_1730_monitor",
  "mode": "execute",
- "cycle": 8454,
+ "cycle": 8455,
  "intervalMin": 5,
  "hot": [],
- "lastError": "    at async fetchSssd (file:///C:/Users/%EA%B9%80%EC%84%A0%EC%95%84/Desktop/neon/src/sssd/fetch.mjs:151:18) |     at async file:///C:/Users/%EA%B9%80%EC%84%A0%EC%95%84/Desktop/neon/src/snapshot.mjs:14:1 | Error: 솜씨당 로그인 필요 (status 401) — 작가웹 세션 만료 |     at get (file:///C:/Users/%EA%B9%80%EC%84%A0%E",
- "lastCycleOk": false
+ "lastCycleOk": true,
+ "lastError": null,
+ "lastActions": null,
+ "lastCapacity": null,
+ "capacityMode": "execute",
+ "durationSec": 140
 }
