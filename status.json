@@ -1,9 +1,9 @@
 {
- "updatedAt": "2026-12-24T07:40:43.795Z",
+ "updatedAt": "2026-12-24T07:48:04.311Z",
  "generatedAt": "12. 24. 오후 04:16",
  "snapshot": "2026-12-24_1616_monitor",
  "mode": "execute",
- "cycle": 8448,
+ "cycle": 8449,
  "intervalMin": 5,
  "hot": [],
  "lastError": "    at async file:///C:/Users/%EA%B9%80%EC%84%A0%EC%95%84/Desktop/neon/src/snapshot.mjs:14:1 | Error: 솜씨당 자동 복구 실패 (현재 https://www.sssd.co.kr/host/login?redirection=%2Fhome). 네이버 로그인이 풀렸을 수 있음 → 데몬 창에서 네이버 로그인 후 작가웹 로그인 필요 |     at ensureSssdLogin (file:///C:/Users/%EA%B9%80%EC%84%A0%EC%95%84/Deskto",
