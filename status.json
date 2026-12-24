@@ -1,24 +1,11 @@
 {
- "updatedAt": "2026-12-24T13:39:45.041Z",
+ "updatedAt": "2026-12-24T13:45:27.677Z",
  "generatedAt": "12. 24. 오후 10:36",
  "snapshot": "2026-12-24_2236_monitor",
  "mode": "execute",
- "cycle": 8486,
+ "cycle": 8487,
  "intervalMin": 5,
  "hot": [],
- "lastCycleOk": true,
- "lastError": null,
- "lastActions": null,
- "lastCapacity": {
-  "mode": "execute",
-  "count": 1,
-  "ok": 1,
-  "skipped": 0,
-  "failed": 0,
-  "items": [
-   "네이버 2026-12-26 15:30 [시즌Best] 풀패키지 크리스마스 휘낭시에 정원 13→11 (잔여 11)"
-  ]
- },
- "capacityMode": "execute",
- "durationSec": 209
+ "lastError": "→ C:\\Users\\김선아\\Desktop\\neon\\data\\snapshots\\2026-12-24_2244_monitor | [감정선프로젝트베이킹 잠실송리단길점] 상품 26개 | page.evaluate: TypeError: Failed to fetch |     at naverGet (C:\\Users\\김선아\\Desktop\\neon\\src\\lib\\api.mjs:5:15) |     at fetchNaver (C:\\Users\\김선아\\Desktop\\neon\\src\\naver\\fetch.mjs:44:26) |     at async fil",
+ "lastCycleOk": false
 }
