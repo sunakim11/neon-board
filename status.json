@@ -1,15 +1,11 @@
 {
- "updatedAt": "2026-12-25T15:57:51.205Z",
+ "updatedAt": "2026-12-25T16:03:23.505Z",
  "generatedAt": "12. 26. 오전 12:55",
  "snapshot": "2026-12-26_0055_monitor",
  "mode": "execute",
- "cycle": 8681,
+ "cycle": 8682,
  "intervalMin": 5,
  "hot": [],
- "lastCycleOk": true,
- "lastError": null,
- "lastActions": null,
- "lastCapacity": null,
- "capacityMode": "execute",
- "durationSec": 121
+ "lastError": "→ C:\\Users\\김선아\\Desktop\\neon\\data\\snapshots\\2026-12-26_0103_monitor | Error: 네이버 로그인 필요 — 파트너센터가 로그인 화면(nidlogin)으로 이동됨. 작업용 Chrome 에서 네이버에 다시 로그인해 주세요. |     at fetchNaver (file:///C:/Users/%EA%B9%80%EC%84%A0%EC%95%84/Desktop/neon/src/naver/fetch.mjs:26:53) |     at runNextTicks (node:internal/proce",
+ "lastCycleOk": false
 }
