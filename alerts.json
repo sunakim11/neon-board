@@ -1,4 +1,11 @@
 {
- "updatedAt": "2026-12-26T12:39:45.415Z",
- "active": []
+ "updatedAt": "2026-12-26T12:45:40.931Z",
+ "active": [
+  {
+   "key": "snapshot",
+   "title": "[긴급] 플랫폼 조회 연속 실패 — 프로그램/플랫폼 확인 필요",
+   "since": "2026-12-26T12:45:40.562Z",
+   "detail": "→ C:\\Users\\김선아\\Desktop\\neon\\data\\snapshots\\2026-12-26_2144_monitor | page.goto: Timeout 30000ms exceeded. | Call log: | \u001b[2m  - navigating to \"https://partner.booking.naver.com/bizes/1383645/biz-items\", waiting until \"domcontentloaded\"\u001b[22m |     at fetchNaver (C:\\Users\\김선아\\Desktop\\neon\\src\\naver\\fetch.mjs:21:14) |     at async file:///C:/Users/%EA%B9%80%EC%84%A0%EC%95%84/Desktop/neon/src/snapshot.mjs:13:1"
+  }
+ ]
 }
