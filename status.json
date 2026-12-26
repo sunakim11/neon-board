@@ -1,15 +1,24 @@
 {
- "updatedAt": "2026-12-26T00:50:53.185Z",
- "generatedAt": "12. 26. 오전 09:44",
- "snapshot": "2026-12-26_0944_monitor",
+ "updatedAt": "2026-12-26T00:59:43.432Z",
+ "generatedAt": "12. 26. 오전 09:56",
+ "snapshot": "2026-12-26_0956_monitor",
  "mode": "execute",
- "cycle": 8745,
+ "cycle": 8746,
  "intervalMin": 5,
  "hot": [],
  "lastCycleOk": true,
  "lastError": null,
  "lastActions": null,
- "lastCapacity": null,
+ "lastCapacity": {
+  "mode": "execute",
+  "count": 1,
+  "ok": 1,
+  "skipped": 0,
+  "failed": 0,
+  "items": [
+   "솜씨당 2026-12-27 16:00 [잠실] 달콤쫀득 감정선 요거트 과일모찌 만들기 8→6 (잔여 6)"
+  ]
+ },
  "capacityMode": "execute",
- "durationSec": 382
+ "durationSec": 223
 }
