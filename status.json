@@ -1,11 +1,15 @@
 {
- "updatedAt": "2026-12-26T13:18:13.549Z",
- "generatedAt": "12. 26. 오후 10:10",
- "snapshot": "2026-12-26_2210_monitor",
+ "updatedAt": "2026-12-26T13:31:05.110Z",
+ "generatedAt": "12. 26. 오후 10:23",
+ "snapshot": "2026-12-26_2223_monitor",
  "mode": "execute",
- "cycle": 8836,
+ "cycle": 8837,
  "intervalMin": 5,
  "hot": [],
- "lastError": "→ C:\\Users\\김선아\\Desktop\\neon\\data\\snapshots\\2026-12-26_2217_monitor | page.goto: Timeout 30000ms exceeded. | Call log: | \u001b[2m  - navigating to \"https://partner.booking.naver.com/bizes/1383645/biz-items\", waiting until \"domcontentloaded\"\u001b[22m |     at fetchNaver (C:\\Users\\김선아\\Desktop\\neon\\src\\naver\\fe",
- "lastCycleOk": false
+ "lastCycleOk": true,
+ "lastError": null,
+ "lastActions": null,
+ "lastCapacity": null,
+ "capacityMode": "execute",
+ "durationSec": 443
 }
