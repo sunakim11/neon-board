@@ -1,11 +1,15 @@
 {
- "updatedAt": "2026-12-26T17:59:32.695Z",
- "generatedAt": "12. 27. 오전 02:40",
- "snapshot": "2026-12-27_0240_monitor",
+ "updatedAt": "2026-12-26T18:08:00.963Z",
+ "generatedAt": "12. 27. 오전 03:04",
+ "snapshot": "2026-12-27_0304_monitor",
  "mode": "execute",
- "cycle": 8869,
+ "cycle": 8870,
  "intervalMin": 5,
  "hot": [],
- "lastError": "    at async fetchSssd (file:///C:/Users/%EA%B9%80%EC%84%A0%EC%95%84/Desktop/neon/src/sssd/fetch.mjs:105:16) |     at async file:///C:/Users/%EA%B9%80%EC%84%A0%EC%95%84/Desktop/neon/src/snapshot.mjs:14:1 | Error: 솜씨당 로그인 필요 — 작가웹 API 인증 정보를 얻지 못함. 데몬 창에서 https://www.sssd.co.kr/host/home 로그인 상태를 확인해 ",
- "lastCycleOk": false
+ "lastCycleOk": true,
+ "lastError": null,
+ "lastActions": null,
+ "lastCapacity": null,
+ "capacityMode": "execute",
+ "durationSec": 203
 }
