@@ -1,15 +1,11 @@
 {
- "updatedAt": "2026-12-26T22:50:44.145Z",
+ "updatedAt": "2026-12-26T23:00:44.045Z",
  "generatedAt": "12. 27. 오전 07:48",
  "snapshot": "2026-12-27_0748_monitor",
  "mode": "execute",
- "cycle": 8904,
+ "cycle": 8905,
  "intervalMin": 5,
  "hot": [],
- "lastCycleOk": true,
- "lastError": null,
- "lastActions": null,
- "lastCapacity": null,
- "capacityMode": "execute",
- "durationSec": 133
+ "lastError": "Call log: | \u001b[2m  - navigating to \"https://www.sssd.co.kr/host/home\", waiting until \"domcontentloaded\"\u001b[22m |     at ensureSssdLogin (C:\\Users\\김선아\\Desktop\\neon\\src\\sssd\\fetch.mjs:33:14) |     at openSssdHost (C:\\Users\\김선아\\Desktop\\neon\\src\\sssd\\fetch.mjs:64:11) |     at fetchSssd (C:\\Users\\김선아\\Deskto",
+ "lastCycleOk": false
 }
