@@ -1,15 +1,11 @@
 {
- "updatedAt": "2026-12-26T17:43:27.906Z",
+ "updatedAt": "2026-12-26T17:51:28.280Z",
  "generatedAt": "12. 27. 오전 02:40",
  "snapshot": "2026-12-27_0240_monitor",
  "mode": "execute",
- "cycle": 8867,
+ "cycle": 8868,
  "intervalMin": 5,
  "hot": [],
- "lastCycleOk": true,
- "lastError": null,
- "lastActions": null,
- "lastCapacity": null,
- "capacityMode": "execute",
- "durationSec": 181
+ "lastError": "    at async file:///C:/Users/%EA%B9%80%EC%84%A0%EC%95%84/Desktop/neon/src/snapshot.mjs:14:1 | page.evaluate: Execution context was destroyed, most likely because of a navigation |     at sssdGet (C:\\Users\\김선아\\Desktop\\neon\\src\\sssd\\fetch.mjs:77:15) |     at get (C:\\Users\\김선아\\Desktop\\neon\\src\\sssd\\fe",
+ "lastCycleOk": false
 }
