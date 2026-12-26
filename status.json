@@ -1,15 +1,11 @@
 {
- "updatedAt": "2026-12-26T00:02:37.509Z",
+ "updatedAt": "2026-12-26T00:09:37.361Z",
  "generatedAt": "12. 26. 오전 08:57",
  "snapshot": "2026-12-26_0857_monitor",
  "mode": "execute",
- "cycle": 8740,
+ "cycle": 8741,
  "intervalMin": 5,
  "hot": [],
- "lastCycleOk": true,
- "lastError": null,
- "lastActions": null,
- "lastCapacity": null,
- "capacityMode": "execute",
- "durationSec": 333
+ "lastError": "[browser] 뒤쪽 탭 열기 실패 → 보통 방식으로 엽니다: 새 탭을 찾지 못함 | page.goto: Timeout 30000ms exceeded. | Call log: | \u001b[2m  - navigating to \"https://partner.booking.naver.com/bizes/1383645/biz-items\", waiting until \"domcontentloaded\"\u001b[22m |     at fetchNaver (C:\\Users\\김선아\\Desktop\\neon\\src\\naver\\fetch.mjs:21:14) |    ",
+ "lastCycleOk": false
 }
