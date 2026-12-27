@@ -1,15 +1,25 @@
 {
- "updatedAt": "2026-12-27T08:38:45.172Z",
- "generatedAt": "12. 27. 오후 05:36",
- "snapshot": "2026-12-27_1736_monitor",
+ "updatedAt": "2026-12-27T08:47:33.720Z",
+ "generatedAt": "12. 27. 오후 05:44",
+ "snapshot": "2026-12-27_1744_monitor",
  "mode": "execute",
- "cycle": 8974,
+ "cycle": 8975,
  "intervalMin": 5,
  "hot": [],
  "lastCycleOk": true,
  "lastError": null,
  "lastActions": null,
- "lastCapacity": null,
+ "lastCapacity": {
+  "mode": "execute",
+  "count": 2,
+  "ok": 2,
+  "skipped": 0,
+  "failed": 0,
+  "items": [
+   "네이버 2026-12-28 13:00 70분 기념일빼낭시에 1인 정원 22→21 (잔여 21)",
+   "네이버 2026-12-28 13:00 70분 산타 곰돌이마들렌 1인 정원 22→21 (잔여 21)"
+  ]
+ },
  "capacityMode": "execute",
- "durationSec": 130
+ "durationSec": 223
 }
