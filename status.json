@@ -1,9 +1,9 @@
 {
- "updatedAt": "2026-12-27T10:38:23.992Z",
- "generatedAt": "12. 27. 오후 07:36",
- "snapshot": "2026-12-27_1936_monitor",
+ "updatedAt": "2026-12-27T10:46:38.190Z",
+ "generatedAt": "12. 27. 오후 07:43",
+ "snapshot": "2026-12-27_1943_monitor",
  "mode": "execute",
- "cycle": 8990,
+ "cycle": 8991,
  "intervalMin": 5,
  "hot": [],
  "lastCycleOk": true,
@@ -11,5 +11,5 @@
  "lastActions": null,
  "lastCapacity": null,
  "capacityMode": "execute",
- "durationSec": 134
+ "durationSec": 189
 }
