@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-27T03:44:52.105Z",
+ "updatedAt": "2026-12-27T03:51:27.421Z",
  "generatedAt": "12. 27. 오후 12:05",
  "snapshot": "2026-12-27_1205_monitor",
  "mode": "execute",
- "cycle": 8936,
+ "cycle": 8937,
  "intervalMin": 5,
  "hot": [],
- "lastError": "→ C:\\Users\\김선아\\Desktop\\neon\\data\\snapshots\\2026-12-27_1243_monitor | page.goto: Timeout 30000ms exceeded. | Call log: | \u001b[2m  - navigating to \"https://partner.booking.naver.com/bizes/1383645/biz-items\", waiting until \"domcontentloaded\"\u001b[22m |     at fetchNaver (C:\\Users\\김선아\\Desktop\\neon\\src\\naver\\fe",
+ "lastError": "→ C:\\Users\\김선아\\Desktop\\neon\\data\\snapshots\\2026-12-27_1250_monitor | page.goto: Timeout 30000ms exceeded. | Call log: | \u001b[2m  - navigating to \"https://partner.booking.naver.com/bizes/1383645/biz-items\", waiting until \"domcontentloaded\"\u001b[22m |     at fetchNaver (C:\\Users\\김선아\\Desktop\\neon\\src\\naver\\fe",
  "lastCycleOk": false
 }
