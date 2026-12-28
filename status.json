@@ -1,15 +1,11 @@
 {
- "updatedAt": "2026-12-28T04:23:06.772Z",
+ "updatedAt": "2026-12-28T04:30:52.826Z",
  "generatedAt": "12. 28. 오후 01:20",
  "snapshot": "2026-12-28_1320_monitor",
  "mode": "execute",
- "cycle": 9130,
+ "cycle": 9131,
  "intervalMin": 5,
  "hot": [],
- "lastCycleOk": true,
- "lastError": null,
- "lastActions": null,
- "lastCapacity": null,
- "capacityMode": "execute",
- "durationSec": 168
+ "lastError": "[감정선프로젝트 잠실점] 상품 14개 | [감정선프로젝트 잠실점] 예약 15건 (2026-12-21~2027-01-27) | Error: 브라우저 데몬에 접속할 수 없습니다 (http://127.0.0.1:9222). 먼저 터미널에서  node src/browser.mjs  를 실행해 창을 켜두세요. |     at connectBrowser (file:///C:/Users/%EA%B9%80%EC%84%A0%EC%95%84/Desktop/neon/src/lib/browser.mjs:62:11) |     at async fetchS",
+ "lastCycleOk": false
 }
