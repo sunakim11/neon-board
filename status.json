@@ -1,11 +1,24 @@
 {
- "updatedAt": "2026-12-28T12:02:30.060Z",
- "generatedAt": "12. 28. 오후 08:46",
- "snapshot": "2026-12-28_2046_monitor",
+ "updatedAt": "2026-12-28T12:12:03.955Z",
+ "generatedAt": "12. 28. 오후 09:08",
+ "snapshot": "2026-12-28_2108_monitor",
  "mode": "execute",
- "cycle": 9178,
+ "cycle": 9179,
  "intervalMin": 5,
  "hot": [],
- "lastError": "[감정선프로젝트 잠실점] 상품 14개 | [감정선프로젝트 잠실점] 예약 16건 (2026-12-21~2027-01-27) | Error: 브라우저 데몬에 접속할 수 없습니다 (http://127.0.0.1:9222). 먼저 터미널에서  node src/browser.mjs  를 실행해 창을 켜두세요. |     at connectBrowser (file:///C:/Users/%EA%B9%80%EC%84%A0%EC%95%84/Desktop/neon/src/lib/browser.mjs:62:11) |     at async fetchS",
- "lastCycleOk": false
+ "lastCycleOk": true,
+ "lastError": null,
+ "lastActions": null,
+ "lastCapacity": {
+  "mode": "execute",
+  "count": 1,
+  "ok": 1,
+  "skipped": 0,
+  "failed": 0,
+  "items": [
+   "네이버 2026-12-31 16:00 70분 탱글촉촉 에그타르트 1인 정원 30→24 (잔여 20)"
+  ]
+ },
+ "capacityMode": "execute",
+ "durationSec": 264
 }
