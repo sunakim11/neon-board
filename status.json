@@ -1,26 +1,11 @@
 {
- "updatedAt": "2026-12-28T08:25:49.285Z",
+ "updatedAt": "2026-12-28T08:49:21.171Z",
  "generatedAt": "12. 28. 오후 05:21",
  "snapshot": "2026-12-28_1721_monitor",
  "mode": "execute",
- "cycle": 9158,
+ "cycle": 9159,
  "intervalMin": 5,
  "hot": [],
- "lastCycleOk": true,
- "lastError": null,
- "lastActions": null,
- "lastCapacity": {
-  "mode": "execute",
-  "count": 3,
-  "ok": null,
-  "skipped": null,
-  "failed": null,
-  "items": [
-   "네이버 2027-01-09 14:00 70분 기념일빼낭시에 1인 정원 30→20 (잔여 20)",
-   "네이버 2027-01-09 14:00 60분 베이킹클래스 1인 (*1인 1체험 필수) 정원 30→20 (잔여 20)",
-   "네이버 2027-01-09 14:00 70분 산타 곰돌이마들렌 1인 정원 30→20 (잔여 20)"
-  ]
- },
- "capacityMode": "execute",
- "durationSec": 292
+ "lastError": "데몬 브라우저가 60초 안에 뜨지 않음",
+ "lastCycleOk": false
 }
