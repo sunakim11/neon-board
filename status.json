@@ -1,11 +1,31 @@
 {
- "updatedAt": "2026-12-28T13:38:46.324Z",
- "generatedAt": "12. 28. 오후 09:52",
- "snapshot": "2026-12-28_2152_monitor",
+ "updatedAt": "2026-12-28T13:48:14.754Z",
+ "generatedAt": "12. 28. 오후 10:44",
+ "snapshot": "2026-12-28_2244_monitor",
  "mode": "execute",
- "cycle": 9186,
+ "cycle": 9187,
  "intervalMin": 5,
  "hot": [],
- "lastError": "[감정선프로젝트 잠실점] 상품 14개 | [감정선프로젝트 잠실점] 예약 17건 (2026-12-21~2027-01-27) | Error: 브라우저 데몬에 접속할 수 없습니다 (http://127.0.0.1:9222). 먼저 터미널에서  node src/browser.mjs  를 실행해 창을 켜두세요. |     at connectBrowser (file:///C:/Users/%EA%B9%80%EC%84%A0%EC%95%84/Desktop/neon/src/lib/browser.mjs:62:11) |     at async fetchS",
- "lastCycleOk": false
+ "lastCycleOk": true,
+ "lastError": null,
+ "lastActions": null,
+ "lastCapacity": {
+  "mode": "execute",
+  "count": 8,
+  "ok": 8,
+  "skipped": 0,
+  "failed": 0,
+  "items": [
+   "네이버 2026-12-31 16:30 70분 기념일빼낭시에 1인 정원 20→18 (잔여 18)",
+   "네이버 2026-12-31 16:30 70분 산타 곰돌이마들렌 1인 정원 20→18 (잔여 18)",
+   "네이버 2026-12-31 16:30 산타 키티 마들렌(12월 추천) 정원 20→18 (잔여 18)",
+   "네이버 2026-12-31 16:30 70분 하트휘낭시에 정원 20→18 (잔여 18)",
+   "네이버 2026-12-31 16:30 [기념일추천] 크리스마스 휘낭시에 정원 20→18 (잔여 18)",
+   "네이버 2027-01-07 18:00 70분 기념일빼낭시에 1인 정원 30→22 (잔여 22)",
+   "네이버 2027-01-07 18:00 60분 베이킹클래스 1인 (*1인 1체험 필수) 정원 30→24 (잔여 22)",
+   "네이버 2027-01-07 18:00 70분 산타 곰돌이마들렌 1인 정원 30→22 (잔여 22)"
+  ]
+ },
+ "capacityMode": "execute",
+ "durationSec": 243
 }
