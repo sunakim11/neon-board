@@ -1,11 +1,26 @@
 {
- "updatedAt": "2026-12-28T08:15:43.582Z",
- "generatedAt": "12. 28. 오후 04:55",
- "snapshot": "2026-12-28_1655_monitor",
+ "updatedAt": "2026-12-28T08:25:49.285Z",
+ "generatedAt": "12. 28. 오후 05:21",
+ "snapshot": "2026-12-28_1721_monitor",
  "mode": "execute",
- "cycle": 9157,
+ "cycle": 9158,
  "intervalMin": 5,
  "hot": [],
- "lastError": "[감정선프로젝트 잠실점] 상품 14개 | [감정선프로젝트 잠실점] 예약 16건 (2026-12-21~2027-01-27) | Error: 브라우저 데몬에 접속할 수 없습니다 (http://127.0.0.1:9222). 먼저 터미널에서  node src/browser.mjs  를 실행해 창을 켜두세요. |     at connectBrowser (file:///C:/Users/%EA%B9%80%EC%84%A0%EC%95%84/Desktop/neon/src/lib/browser.mjs:62:11) |     at async fetchS",
- "lastCycleOk": false
+ "lastCycleOk": true,
+ "lastError": null,
+ "lastActions": null,
+ "lastCapacity": {
+  "mode": "execute",
+  "count": 3,
+  "ok": null,
+  "skipped": null,
+  "failed": null,
+  "items": [
+   "네이버 2027-01-09 14:00 70분 기념일빼낭시에 1인 정원 30→20 (잔여 20)",
+   "네이버 2027-01-09 14:00 60분 베이킹클래스 1인 (*1인 1체험 필수) 정원 30→20 (잔여 20)",
+   "네이버 2027-01-09 14:00 70분 산타 곰돌이마들렌 1인 정원 30→20 (잔여 20)"
+  ]
+ },
+ "capacityMode": "execute",
+ "durationSec": 292
 }
