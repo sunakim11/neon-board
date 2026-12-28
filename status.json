@@ -1,15 +1,11 @@
 {
- "updatedAt": "2026-12-28T14:04:59.571Z",
+ "updatedAt": "2026-12-28T14:17:29.599Z",
  "generatedAt": "12. 28. 오후 11:02",
  "snapshot": "2026-12-28_2302_monitor",
  "mode": "execute",
- "cycle": 9189,
+ "cycle": 9190,
  "intervalMin": 5,
  "hot": [],
- "lastCycleOk": true,
- "lastError": null,
- "lastActions": null,
- "lastCapacity": null,
- "capacityMode": "execute",
- "durationSec": 167
+ "lastError": "→ C:\\Users\\김선아\\Desktop\\neon\\data\\snapshots\\2026-12-28_2310_monitor | page.waitForTimeout: Target page, context or browser has been closed |     at fetchNaver (C:\\Users\\김선아\\Desktop\\neon\\src\\naver\\fetch.mjs:22:14) |     at async file:///C:/Users/%EA%B9%80%EC%84%A0%EC%95%84/Desktop/neon/src/snapshot.mj",
+ "lastCycleOk": false
 }
