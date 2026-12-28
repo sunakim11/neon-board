@@ -1,9 +1,9 @@
 {
- "updatedAt": "2026-12-28T11:39:14.384Z",
- "generatedAt": "12. 28. 오후 08:35",
- "snapshot": "2026-12-28_2035_monitor",
+ "updatedAt": "2026-12-28T11:50:00.629Z",
+ "generatedAt": "12. 28. 오후 08:46",
+ "snapshot": "2026-12-28_2046_monitor",
  "mode": "execute",
- "cycle": 9176,
+ "cycle": 9177,
  "intervalMin": 5,
  "hot": [],
  "lastCycleOk": true,
@@ -12,9 +12,9 @@
  "lastCapacity": {
   "mode": "execute",
   "count": 3,
-  "ok": null,
-  "skipped": null,
-  "failed": null,
+  "ok": 3,
+  "skipped": 0,
+  "failed": 0,
   "items": [
    "네이버 2027-01-03 16:00 70분 기념일빼낭시에 1인 정원 30→22 (잔여 22)",
    "네이버 2027-01-03 16:00 60분 베이킹클래스 1인 (*1인 1체험 필수) 정원 30→24 (잔여 22)",
@@ -22,5 +22,5 @@
   ]
  },
  "capacityMode": "execute",
- "durationSec": 250
+ "durationSec": 319
 }
