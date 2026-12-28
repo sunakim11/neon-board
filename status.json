@@ -1,15 +1,11 @@
 {
- "updatedAt": "2026-12-28T01:36:01.563Z",
+ "updatedAt": "2026-12-28T01:56:15.817Z",
  "generatedAt": "12. 28. 오전 10:33",
  "snapshot": "2026-12-28_1033_monitor",
  "mode": "execute",
- "cycle": 9111,
+ "cycle": 9112,
  "intervalMin": 5,
  "hot": [],
- "lastCycleOk": true,
- "lastError": null,
- "lastActions": null,
- "lastCapacity": null,
- "capacityMode": "execute",
- "durationSec": 133
+ "lastError": "→ C:\\Users\\김선아\\Desktop\\neon\\data\\snapshots\\2026-12-28_1041_monitor | [감정선프로젝트베이킹 잠실송리단길점] 상품 26개",
+ "lastCycleOk": false
 }
