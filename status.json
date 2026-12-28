@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-28T03:10:40.324Z",
+ "updatedAt": "2026-12-28T03:17:36.862Z",
  "generatedAt": "12. 28. 오전 11:57",
  "snapshot": "2026-12-28_1157_monitor",
  "mode": "execute",
- "cycle": 9121,
+ "cycle": 9122,
  "intervalMin": 5,
  "hot": [],
- "lastError": "          ^\r | Error: 브라우저 데몬에 접속할 수 없습니다 (http://127.0.0.1:9222). 먼저 터미널에서  node src/browser.mjs  를 실행해 창을 켜두세요.\r |     at connectBrowser (file:///C:/Users/%EA%B9%80%EC%84%A0%EC%95%84/Desktop/neon/src/lib/browser.mjs:62:11)\r |     at async fetchNaver (file:///C:/Users/%EA%B9%80%EC%84%A0%EC%95%84/De",
+ "lastError": "→ C:\\Users\\김선아\\Desktop\\neon\\data\\snapshots\\2026-12-28_1216_monitor | page.goto: Timeout 30000ms exceeded. | Call log: | \u001b[2m  - navigating to \"https://partner.booking.naver.com/bizes/1383645/biz-items\", waiting until \"domcontentloaded\"\u001b[22m |     at fetchNaver (C:\\Users\\김선아\\Desktop\\neon\\src\\naver\\fe",
  "lastCycleOk": false
 }
