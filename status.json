@@ -1,9 +1,9 @@
 {
- "updatedAt": "2026-12-29T03:11:21.227Z",
- "generatedAt": "12. 29. 오후 12:09",
- "snapshot": "2026-12-29_1209_monitor",
+ "updatedAt": "2026-12-29T03:18:42.535Z",
+ "generatedAt": "12. 29. 오후 12:16",
+ "snapshot": "2026-12-29_1216_monitor",
  "mode": "execute",
- "cycle": 9301,
+ "cycle": 9302,
  "intervalMin": 5,
  "hot": [],
  "lastCycleOk": true,
@@ -11,16 +11,14 @@
  "lastActions": null,
  "lastCapacity": {
   "mode": "execute",
-  "count": 3,
-  "ok": 3,
+  "count": 1,
+  "ok": 1,
   "skipped": 0,
   "failed": 0,
   "items": [
-   "네이버 2026-12-29 14:30 70분 기념일빼낭시에 1인 정원 30→22 (잔여 22)",
-   "네이버 2026-12-29 14:30 60분 베이킹클래스 1인 (*1인 1체험 필수) 정원 30→22 (잔여 22)",
-   "네이버 2026-12-29 14:30 70분 산타 곰돌이마들렌 1인 정원 30→22 (잔여 22)"
+   "네이버 2026-12-29 14:00 (NEW) 키티 왁뿌 아그작 케이크 정원 10→8 (잔여 4)"
   ]
  },
  "capacityMode": "execute",
- "durationSec": 144
+ "durationSec": 134
 }
