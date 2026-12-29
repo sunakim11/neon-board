@@ -1,24 +1,15 @@
 {
- "updatedAt": "2026-12-29T12:00:15.147Z",
- "generatedAt": "12. 29. 오후 08:57",
- "snapshot": "2026-12-29_2057_monitor",
+ "updatedAt": "2026-12-29T12:07:36.132Z",
+ "generatedAt": "12. 29. 오후 09:05",
+ "snapshot": "2026-12-29_2105_monitor",
  "mode": "execute",
- "cycle": 9350,
+ "cycle": 9351,
  "intervalMin": 5,
  "hot": [],
  "lastCycleOk": true,
  "lastError": null,
  "lastActions": null,
- "lastCapacity": {
-  "mode": "execute",
-  "count": 1,
-  "ok": 1,
-  "skipped": 0,
-  "failed": 0,
-  "items": [
-   "네이버 2027-01-02 14:00 70분 산타 곰돌이마들렌 1인 정원 22→20 (잔여 20)"
-  ]
- },
+ "lastCapacity": null,
  "capacityMode": "execute",
- "durationSec": 143
+ "durationSec": 128
 }
