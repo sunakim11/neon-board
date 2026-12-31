@@ -1,11 +1,33 @@
 {
- "updatedAt": "2026-12-31T05:01:57.628Z",
- "generatedAt": "12. 31. 오후 01:49",
- "snapshot": "2026-12-31_1349_monitor",
+ "updatedAt": "2026-12-31T05:30:20.096Z",
+ "generatedAt": "12. 31. 오후 02:26",
+ "snapshot": "2026-12-31_1426_monitor",
  "mode": "execute",
- "cycle": 9604,
+ "cycle": 9605,
  "intervalMin": 5,
  "hot": [],
- "lastError": "→ C:\\Users\\김선아\\Desktop\\neon\\data\\snapshots\\2026-12-31_1401_monitor | page.goto: net::ERR_ADDRESS_UNREACHABLE at https://partner.booking.naver.com/bizes/1383645/biz-items | Call log: | \u001b[2m  - navigating to \"https://partner.booking.naver.com/bizes/1383645/biz-items\", waiting until \"domcontentloaded\"\u001b",
- "lastCycleOk": false
+ "lastCycleOk": true,
+ "lastError": null,
+ "lastActions": null,
+ "lastCapacity": {
+  "mode": "execute",
+  "count": 10,
+  "ok": 8,
+  "skipped": 2,
+  "failed": 0,
+  "items": [
+   "네이버 2026-12-31 16:30 70분 기념일빼낭시에 1인 정원 9→8 (잔여 8)",
+   "네이버 2026-12-31 16:30 [시즌Best] 풀패키지 크리스마스 휘낭시에 정원 11→10 (잔여 8)",
+   "네이버 2026-12-31 16:30 70분 토스트 휘낭시에 정원 9→8 (잔여 8)",
+   "네이버 2026-12-31 16:30 70분 산타 곰돌이마들렌 1인 정원 14→13 (잔여 8)",
+   "네이버 2026-12-31 16:30 80분 키티 빼빼로 휘낭시에 정원 11→10 (잔여 8)",
+   "네이버 2026-12-31 16:30 산타 키티 마들렌(12월 추천) 정원 9→8 (잔여 8)",
+   "네이버 2026-12-31 16:30 70분 하트휘낭시에 정원 9→8 (잔여 8)",
+   "네이버 2026-12-31 16:30 [기념일추천] 크리스마스 휘낭시에 정원 9→8 (잔여 8)",
+   "솜씨당 2026-12-31 16:30 [송파] 빼빼로 휘낭시에 6pc 빼빼로데이&기념일 선물 준비하기 9→8 (잔여 8)",
+   "솜씨당 2026-12-31 16:30 [잠실] 빼빼로휘낭시에 기념일데이트 추천(선물포장가능) 9→8 (잔여 8)"
+  ]
+ },
+ "capacityMode": "execute",
+ "durationSec": 215
 }
