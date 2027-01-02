@@ -1,15 +1,24 @@
 {
- "updatedAt": "2027-01-02T14:10:09.936Z",
- "generatedAt": "1. 2. 오후 11:08",
- "snapshot": "2027-01-02_2308_monitor",
+ "updatedAt": "2027-01-02T14:17:18.940Z",
+ "generatedAt": "1. 2. 오후 11:15",
+ "snapshot": "2027-01-02_2315_monitor",
  "mode": "execute",
- "cycle": 10032,
+ "cycle": 10033,
  "intervalMin": 5,
  "hot": [],
  "lastCycleOk": true,
  "lastError": null,
  "lastActions": null,
- "lastCapacity": null,
+ "lastCapacity": {
+  "mode": "execute",
+  "count": 1,
+  "ok": 1,
+  "skipped": 0,
+  "failed": 0,
+  "items": [
+   "네이버 2027-01-09 13:30 70분 탱글촉촉 에그타르트 1인 정원 30→24 (잔여 22)"
+  ]
+ },
  "capacityMode": "execute",
- "durationSec": 114
+ "durationSec": 124
 }
